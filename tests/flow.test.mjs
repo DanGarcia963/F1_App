@@ -14,17 +14,22 @@ function evaluateModel(file,globalName,mock){
  return model;
 }
 test('temporada actual se obtiene desde PostgreSQL y respeta categoría',async()=>{
- let statement='',params;
+ const calls=[];
  const Model=evaluateModel('categories','CategoriesModel',{
-   async query(s,p){statement=s;params=p;return [[{
-     id_Temporada:6,anio:2026,finalizada:0,grandes_premios:23
-   }]];}
+   async query(statement,params){
+     calls.push({statement,params});
+     if (params.length === 2) return params[0] === 3 ? [[{finalizada:1}]] : [[]];
+     return [[{id_Temporada:6,anio:2026,finalizada:0,grandes_premios:18}]];
+   }
  });
- const result=await Model.obtenerTemporadaActual(1);
- assert.equal(result.anio,2026);
- assert.deepEqual([...params],[1]);
- assert.match(statement,/gp\.id_categoria\s*=\s*\?/);
- assert.match(statement,/ORDER BY t\.anio DESC/);
+ const indycar=await Model.obtenerTemporadaActual(3);
+ const formula1=await Model.obtenerTemporadaActual(1);
+ assert.equal(indycar.anio,2026);
+ assert.equal(indycar.finalizada,1);
+ assert.equal(formula1.finalizada,0);
+ assert.deepEqual(calls.map(({params})=>[...params]),[[3],[3,6],[1],[1,6]]);
+ assert.match(calls[0].statement,/gp\.id_categoria\s*=\s*\?/);
+ assert.match(calls[0].statement,/ORDER BY t\.anio DESC/);
 });
 test('estadísticas por equipo solo cuentan carreras de su temporada y equipo',async()=>{
  let statement='',params;

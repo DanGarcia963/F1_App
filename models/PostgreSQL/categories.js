@@ -33,7 +33,19 @@ export class CategoriesModel {
         GROUP BY t.id_temporada, t.anio, t.finalizada
         ORDER BY t.anio DESC
         LIMIT 1`, [idCategoria]);
-      return rows[0] || null;
+      const temporada = rows[0];
+      if (!temporada) return null;
+
+      // El estado por categoría puede estar disponible aunque F1 siga abierta.
+      try {
+        const [[estado]] = await connectionPostgres.query(
+          'SELECT finalizada::integer AS finalizada FROM temporadas_categoria WHERE id_categoria = ? AND temporada_id = ?',
+          [idCategoria, temporada.id_Temporada]);
+        if (estado) temporada.finalizada = estado.finalizada;
+      } catch (error) {
+        if (error.code !== '42P01') throw error;
+      }
+      return temporada;
     }
 
 }

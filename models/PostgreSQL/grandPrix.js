@@ -22,7 +22,7 @@
             c.nombre AS "Nombre_Circuito",
             c.pais AS "Pais",
             gp.fecha,
-            COALESCE(g.codigo_fia, 'Aún no se disputa') AS "Ganador",
+            COALESCE(g.codigo_fia, g.apellido, 'Aún no se disputa') AS "Ganador",
             COALESCE(pp.codigo_fia, 'NO TIME') AS "Pole_Position",
             COALESCE(vr.codigo_fia, 'NO TIME') AS "Vuelta_Rapida"
         FROM grandes_premios gp
@@ -77,6 +77,25 @@
      }
 
     static async obtenerCampeonatoPilotosPorAnio (categoria, anio) {
+      try {
+        const [oficial] = await connectionPostgres.query(`
+          SELECT t.anio AS "temporada", p.id_piloto AS "id_Piloto",
+             CONCAT_WS(' ', p.codigo_fia, COALESCE(pt.numero,p.numero)) AS "Piloto",
+             CONCAT_WS(' ', p.nombre,p.apellido) AS nombre_completo, e.nombre AS "Equipo",
+             co.puntos AS puntos_totales
+          FROM clasificacion_pilotos_oficial co
+          JOIN temporadas_categoria tc USING (id_categoria,temporada_id)
+          JOIN temporada t ON t.id_temporada=co.temporada_id
+          JOIN piloto p ON p.id_piloto=co.piloto_id
+          LEFT JOIN pilotos_temporada pt ON pt.temporada_id=t.id_temporada AND pt.piloto_id=p.id_piloto
+          LEFT JOIN equipo e ON e.id_equipo=pt.equipo_id AND e.id_categoria=co.id_categoria
+          WHERE t.anio = ? AND co.id_categoria = ? AND tc.clasificacion_verificada
+          ORDER BY co.posicion`, [anio, categoria]);
+        if (oficial.length) return oficial;
+      } catch (error) {
+        if (error.code !== '42P01') throw error;
+      }
+
       const [rows] = await connectionPostgres.query(`
         SELECT t.anio AS "temporada", p.id_piloto AS "id_Piloto",
           CONCAT(p.codigo_fia, ' ', COALESCE(pt.numero,p.numero)) AS "Piloto",
