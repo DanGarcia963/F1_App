@@ -125,6 +125,38 @@ function seekTo(value){
 function setControls(enabled){
   for(const key of ['play','reset','seek','speed']) ui[key].disabled=!enabled;
 }
+const portraitFolders2026 = {
+  "ALB": "Alex Albon",
+  "LIN": "Arvid Lindblad",
+  "SAI": "Carlos Sainz Jr",
+  "ALO": "Fernando Alonso",
+  "HAD": "Isack Hadjar",
+  "ANT": "Andrea Kimi Antonelli",
+  "STR": "Lance Stroll",
+  "NOR": "Lando Norris",
+  "LAW": "Liam Lawson",
+  "VER": "Max Verstappen",
+  "PIA": "Oscar Piastri"
+};
+
+function addPortrait(avatar, driver, year) {
+  const folder = year === '2026' && portraitFolders2026[driver.name_acronym];
+  const fallback = portraits[driver.headshot_url] || driver.headshot_url;
+  const sources = [];
+  if (folder) sources.push('/Driver_photos/' + encodeURIComponent(folder) + '/2026.png');
+  if (fallback) sources.push(fallback);
+  if (!sources.length) return;
+
+  const image = node('img');
+  image.alt = '';
+  image.onerror = () => {
+    if (sources.length) image.src = sources.shift();
+    else image.hidden = true;
+  };
+  image.src = sources.shift();
+  avatar.append(image);
+}
+
 async function selectRace(){
   const token=++selection;
   const session=sessions.find(item=>String(item.session_key)===ui.race.value);
@@ -157,10 +189,7 @@ async function selectRace(){
       card.style.setProperty('--team',/^[0-9a-f]{6}$/i.test(d.team_colour??'')?'#'+d.team_colour:'#aeb9cb');
       const initials=d.name_acronym||'#'+number;
       const avatar=node('span',initials);avatar.className='portrait';
-      const url=portraits[d.headshot_url]||d.headshot_url;
-      if(url){
-        const image=node('img');image.alt='';image.onerror=()=>{image.hidden=true;};image.src=url;avatar.append(image);
-      }
+      addPortrait(avatar, d, session.date_start.slice(0, 4));
       card.style.transform='translateX('+((position-1)*92)+'px)';
       card.append(avatar,node('span',initials),node('small','#'+number));
       ui.track.append(card);
