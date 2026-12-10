@@ -57,6 +57,7 @@
   </header>
 
   <main class="min-w-md max-w-full mx-auto px-4 py-8">
+    <a id="gpReplay" hidden class="px-4 py-2 rounded bg-red-700 text-white">Ver repetición</a>
     <!-- Contenedor de resultados (se muestra si hay datos) -->
      <div class="gp-layout">
     <section id="gridGrandPrixEdit" class="gp-summary-card">
@@ -245,6 +246,14 @@
   const nombreGP = GPPoint[0].Nombre_GP
   gpTitle.textContent = `Gran Premio: ${nombreGP}`
   document.title = `  ${gpTitle.textContent} | F1 App`;
+  const gpDate = String(GPPoint[0].fecha ?? '').slice(0, 10);
+  if (idCategoria === '1' && Number(anio) === 2026 && GPPoint[0].tipo_carrera === 'GP'
+      && /^2026-\d{2}-\d{2}$/.test(gpDate)) {
+    const replay = document.getElementById('gpReplay');
+    replay.href = '/repeticiones?' + new URLSearchParams({fecha: gpDate, gp: idGP});
+    replay.hidden = false;
+  }
+
             // GET -> devuelve array de resultados
   const endpointAllPilotos = `/api/pilotoTemporada/obtenerPilotosPorTemporada/${idCategoria}/${idSeason}`;                               // fallback
   const endpointGuardar = `/api/resultados/crearResultado/`;      // POST -> guarda resultados (ajusta)
