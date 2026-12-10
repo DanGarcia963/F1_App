@@ -50,6 +50,7 @@ export const crearApp = (Modelos) => {
   app.get('/main', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/main.html'))
   app.get('/seasons', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/seasons.html'))
   app.get('/season', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/season.html'))
+  app.get('/repeticiones', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/repeticiones.html'))
   app.get('/granPremio', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/gran_Premio.html'))
   app.get('/pilotos', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/pilotos.html'))
   app.get('/teams', soloPublico, (req, res) => res.sendFile(__dirname + '/pages/teams.html'))
