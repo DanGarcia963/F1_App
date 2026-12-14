@@ -95,6 +95,7 @@
       background-color: transparent;
     }
   </style>
+  <script src="/helmets.js"></script>
 </head>
 <body class="bg-neutral-950 text-white min-h-screen items-center p-6">
   <div class="grid grid-cols-1 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 rounded-lg overflow-hidden shadow-lg relative">
@@ -106,6 +107,7 @@
       <span id="fotoPiloto"></span>
       <p id="nombrePiloto" class="mt-4 text-xl font-bold"></p>
       <p id="equipoPiloto" class="text-neutral-400"></p>
+      <div id="driverHelmet" class="text-center text-sm" hidden></div>
     </div>
     <!-- Datos del piloto -->
     <div id="infoGridDetalles" class="grid grid-cols-1 p-4 items-start">
@@ -385,6 +387,7 @@
         document.getElementById("fotoPiloto").innerHTML =  `<img src="${imgPUrl}" alt="Piloto ${infoPiloto.nombre_completo}" class="w-40 h-40 rounded-full border border-neutral-700 object-cover">`
         document.getElementById("equipoPiloto").textContent = infoPiloto.equipo;
         document.getElementById("nombrePiloto").textContent = infoPiloto.nombre_completo;
+        renderDriverHelmet(infoPiloto.nombre_completo);
         document.getElementById("nacionalidadPiloto").textContent = infoPiloto.nacionalidad;
         document.getElementById("fechaNacimiento").textContent = newDate;
         document.getElementById("numeroPiloto").textContent = infoPiloto.identificador;
@@ -412,3 +415,4 @@
 
 </body>
 </html>
+
