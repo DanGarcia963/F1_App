@@ -159,5 +159,12 @@
     "source": "https://github.com/teresakrchen/f1-team-logo-2026/blob/main/Audi.avif",
     "origin": "Audi logo via teresakrchen/f1-team-logo-2026",
     "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Yuki Tsunoda/2026.webp",
+    "gitBlob": "2a5da4b4ed1470a0cc0a4ac16bdd8588e4653135",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Racing%20Bulls/TSU.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
   }
 ]
