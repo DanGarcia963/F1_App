@@ -24,7 +24,8 @@ for(const r of catalog.records){
     const url=new URL(r.source.url);
     if(url.protocol!=='https:'||!allowed.has(url.hostname))throw Error('Unexpected source');
     for(let attempt=0;attempt<3;attempt++){
-      const response=await fetch(url,{signal:AbortSignal.timeout(45000),headers:{'User-Agent':'F1_App HistoricalCarArchive/1.0 (https://github.com/DanGarcia963/F1_App; educational archive)','Accept':'image/*'},redirect:'error'});
+      const response=await fetch(url,{signal:AbortSignal.timeout(45000),headers:{'User-Agent':'F1_App HistoricalCarArchive/1.0 (https://github.com/DanGarcia963/F1_App; educational archive)','Accept':'image/*'},redirect:'follow'});
+      if(!allowed.has(new URL(response.url).hostname))throw Error('Unexpected redirect host');
       if(response.ok){const length=Number(response.headers.get('content-length')||0);if(length>15000000)throw Error('Image exceeds limit');input=Buffer.from(await response.arrayBuffer());break;}
       if(![429,500,502,503,504].includes(response.status))throw Error('HTTP '+response.status);
       const retry=Number(response.headers.get('retry-after')||0);

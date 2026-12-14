@@ -1,0 +1,37 @@
+name: Import historical F1 car archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [frontend-deploy]
+    paths:
+      - '.github/workflows/import-car-archive.yml'
+permissions:
+  contents: write
+concurrency:
+  group: f1-historical-car-archive
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/frontend-deploy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: frontend-deploy
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run assets:history
+      - name: Record local image files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/cars public/assets/CARS_IMPORT_REPORT.json
+          if git diff --cached --quiet; then
+            echo "No new files"
+          else
+            git commit -m "Import sourced historical car PNG assets"
+            git push origin HEAD:frontend-deploy
+          fi

@@ -19,7 +19,8 @@ function team(name){return pick(list('teams',name),()=>true);}
 function car(name,model,year){
  const y=Number(year);
  const rows=catalog.filter(r=>key(r.team)===key(name)&&r.year===y);
- const matched=rows.find(r=>norm(r.model)===norm(model)||norm(r.fullName)===norm(model)||norm(r.chassisId)===norm(model));
+ const modelKey=s=>norm(s).replace(/^f1(?=w\d)/,'');
+ const matched=rows.find(r=>modelKey(r.model)===modelKey(model)||norm(r.fullName)===norm(model)||norm(r.chassisId)===norm(model));
  if(matched?.localUrl)return matched.localUrl;
  const items=list('cars',name);
  const exact=pick(items,e=>(!e.year||e.year===y)&&norm(e.file)===norm(model));
@@ -83,7 +84,8 @@ function renderCarArchive(root,name){
      if(r.localUrl){const img=el('img');img.src=r.localUrl;img.alt=r.fullName;img.loading='lazy';img.decoding='async';img.onerror=()=>{img.replaceWith(el('p','fd-media-empty','Imagen local no disponible'));};card.append(img);}
      else card.append(el('div','fd-car-missing','Imagen pendiente'));
      const cap=el('figcaption');cap.append(el('strong','',r.year+' · '+r.fullName),el('span','',r.team));
-     if(r.source&&r.localKind!=='legacy'){
+     if(r.note)cap.append(el('small','fd-car-credit',r.note));
+     if(r.localUrl&&r.source&&r.localKind!=='legacy'){
        const credit=el('small','fd-car-credit',r.source.credit+' · '+r.source.license);cap.append(credit);
        if(r.source.page){const a=el('a','','Fuente y licencia');a.href=r.source.page;a.target='_blank';a.rel='noopener noreferrer';cap.append(a);}
        if(r.source.confidence?.includes('not manually verified'))cap.append(el('small','fd-car-credit','Referencia de artículo; sin revisión visual individual.'));
