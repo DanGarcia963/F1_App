@@ -1,0 +1,998 @@
+{
+  "added": 165,
+  "skipped": 70,
+  "failed": 0,
+  "missing": 35,
+  "results": [
+    {
+      "path": "cars/Benetton/2000/benetton-b200.png",
+      "sha256": "a283244807a7a595b5175df656c3b36c05a5f8fd85a9198592f795d39e4933f5",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Benetton_F1_2000.jpg/960px-Benetton_F1_2000.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Benetton/2001/benetton-b201.png",
+      "sha256": "1425af50e5fb16e68102ac4a8df97d3b1da454ad1f6aec5ac61a8860414bcb88",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Button_2001_French_Grand_Prix.jpg/960px-Button_2001_French_Grand_Prix.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2002/renault-r202.png",
+      "sha256": "cc3e227313b07b1ee5990e2e4ad7f6627ff8913e5c8a3920697e310e856f1914",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Button_Silverstone_2002.jpg/960px-Button_Silverstone_2002.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2005/renault-r25.png",
+      "sha256": "d33b9f86a888d6a0165c8c817aef14ae3d9f8006848ddd4ecbdf0ff676a5d796",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Alonso_%28Renault%29_qualifying_at_USGP_2005.jpg/960px-Alonso_%28Renault%29_qualifying_at_USGP_2005.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2006/renault-r26.png",
+      "sha256": "f0b5994cc45202e4b4f647d32012c308aa80bcdcec0655332e5b5fc55b6b724b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Renault_R26_front-left_2017_Museo_Fernando_Alonso.jpg/960px-Renault_R26_front-left_2017_Museo_Fernando_Alonso.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2007/renault-r27.png",
+      "sha256": "cb91279e208fb386262528fef1d2875c425dc4bba5fc17d2a7dbd443a4143559",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Heikki_Kovalainen_2007_Britain_2.jpg/960px-Heikki_Kovalainen_2007_Britain_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2008/renault-r28.png",
+      "sha256": "ceca14963d2050369159f5c169645a7305574a8783a3cd476c276aae81a8b261",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nelson_Piquet_2008_test_3.jpg/960px-Nelson_Piquet_2008_test_3.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2009/renault-r29.png",
+      "sha256": "e5c91b73a48b9ebc0abe2b0acc18c7267c3908ebcd92b389fff86e3f7588e452",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Alonso_2009_Spain.jpg/960px-Alonso_2009_Spain.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2010/renault-r30.png",
+      "sha256": "a0de7d8265c4101250910db0aa57b62c807be7c698cc9cf92ca01320756c51b6",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kubica_Bahrain_Grand_Prix_2010_%28cropped%29.jpg/960px-Kubica_Bahrain_Grand_Prix_2010_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2011/renault-r31.png",
+      "sha256": "b1a83c578d30db93fa10a25209f3cf370bbc3418eca9bbceb65ba8e911481f0a",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Vitaly_Petrov_%286196175970%29.jpg/960px-Vitaly_Petrov_%286196175970%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Lotus F1/2012/lotus-f1-e20.png",
+      "sha256": "b3c0c9c658e3dc4c706f16736a67b96c560dbd66edf3aeac9fe65b6c1cee4b82",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kimi_Raikkonen_2012_Malaysia_FP1.jpg/960px-Kimi_Raikkonen_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Lotus F1/2013/lotus-f1-e21.png",
+      "sha256": "8a938b4a89ff2a0320d632fe565c5effb3279d9fdab38b831a3e0084f0a3fc33",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kimi_Raikkonen_2013_Malaysia_FP2.jpg/960px-Kimi_Raikkonen_2013_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Lotus F1/2014/lotus-f1-e22.png",
+      "sha256": "bd084245b9d5b5679e7673af02606735e7a760dbaee9c8a7a29c1e632c4d0543",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lotus_E22_Maldonado_Silverstone_2014_%283%29.jpg/960px-Lotus_E22_Maldonado_Silverstone_2014_%283%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Lotus F1/2015/lotus-f1-e23.png",
+      "sha256": "0498f53cf17218c4bb06428d278c74e0a8b128abef7d3adac95ec0df0fa95437",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Romain_Grosjean_2015_Malaysia_FP1.jpg/960px-Romain_Grosjean_2015_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2016/renault-rs16.png",
+      "sha256": "a6746f3f4033055857ee21dcc4011855d76be669dbc03dd2121ff7117b16ed20",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jolyon_Palmer_2016_Malaysia_FP2_1.jpg/960px-Jolyon_Palmer_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Renault/2017/renault-rs17.png",
+      "sha256": "95caff8d7625cd34982a4412c299266f475c974ef9d4a71169ea80f23e178ab0",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Nico_Hulkenberg_2017_Malaysia_FP2_2.jpg/960px-Nico_Hulkenberg_2017_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Alpine/2024/alpine-a524.png",
+      "sha256": "b94921f8579be907da142f485d9d225e1af406d72465a013e8fbebc187b6e223",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Alpine.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Alpine/2025/alpine-a525.png",
+      "sha256": "361222afc2cb8223799feaa413f23f25967af7955db18a39652bd9f41fc63d55",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Alpine.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jordan/2001/jordan-ej11.png",
+      "sha256": "fe53ce461b01b6657746b691c8b6e76d9d6caedd590d508ebf838f4ba0eba06b",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Heinz-Harald_Frentzen_2001_Canada.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jordan/2002/jordan-ej12.png",
+      "sha256": "0de609d8fa5720d9865cd57de95f8b864d1bc881eca36cca300b938c5c4b9570",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Jodan_honda_ej12.JPG/960px-Jodan_honda_ej12.JPG",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jordan/2003/jordan-ej13.png",
+      "sha256": "ddd71b6139383b43c39cc12a84a1d3e8fcc78ddec1d3d6c1cd03dbce1bdd19a6",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Giancarlo_Fisichella_2003_Silverstone_8.jpg/960px-Giancarlo_Fisichella_2003_Silverstone_8.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jordan/2004/jordan-ej14.png",
+      "sha256": "b9520e3b4d3c4274956170cc4f4bb4c5af15895327b0ce70b5d61c8727109a98",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nick_Heidfeld_2004_Canada_cropped.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Midland/2006/midland-m16.png",
+      "sha256": "f94c05cda02bff1a0198465de9e262696069323583744750965561f5402d81f4",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/Tiago_Monteiro_2006_April.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2008/force-india-vjm01.png",
+      "sha256": "3e4172e4945b6b3ddc89f30d5a7d79f4babb997e0c6b9bc35254275e3fcdb647",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2008_Force_India_VJM01.jpg/960px-2008_Force_India_VJM01.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2009/force-india-vjm02.png",
+      "sha256": "bef1752a3b92fa5824267ecfe22a44d00d051d0d57100da43e13c22f31cb26f2",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fisichella_Spain_2009.jpg/960px-Fisichella_Spain_2009.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2010/force-india-vjm03.png",
+      "sha256": "0b0b13e21ab844c36e26b24b0a059fdf713076411e40eda41c6f4edafade1dac",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Liuzzi_Bahrain_2010_%28cropped%29.jpg/960px-Liuzzi_Bahrain_2010_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2011/force-india-vjm04.png",
+      "sha256": "795f58befa6ae83185734512e8d17a6fded54ff64549669aa0e1b3c3af7bbb0a",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Paul_Di_Resta_%286182439125%29.jpg/960px-Paul_Di_Resta_%286182439125%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2012/force-india-vjm05.png",
+      "sha256": "5d27c1e045714de88f5e4aca04a087fb87c8e6dbc5929a24d48d8dcb816f57f6",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nico_Hulkenberg_2012_Malaysia_FP1.jpg/960px-Nico_Hulkenberg_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2013/force-india-vjm06.png",
+      "sha256": "68f768d8d68991c83bdbb097014ef7ddae886dc82cded4fb4205a351a6f374fb",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Adrian_Sutil_2013_Malaysia_FP2.jpg/960px-Adrian_Sutil_2013_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2014/force-india-vjm07.png",
+      "sha256": "a664b10fe4ee231ac5118ffd94bfcd028b9aecab5f7e5477edc93c3428e8de8b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/F1_-_Force_India_-_Nico_H%C3%BClkenberg_%2814428318228%29.jpg/960px-F1_-_Force_India_-_Nico_H%C3%BClkenberg_%2814428318228%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2016/force-india-vjm09.png",
+      "sha256": "202825c8fa216a329e4f2ff66082300cf1647d9c3f7ecb461d1592833fa3757e",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sergio_Perez_2016_Malaysia_FP2_1.jpg/960px-Sergio_Perez_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Force India/2017/force-india-vjm10.png",
+      "sha256": "b362c37247d4855710374e9b3d7064f11c99f32740e9aa573dc9e3f1511de301",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Esteban_Ocon_2017_Malaysia_FP2_2.jpg/960px-Esteban_Ocon_2017_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Aston Martin/2024/aston-martin-amr24.png",
+      "sha256": "309b660c7b56282164120da06daf08738f8944151afc418378d6038a84e52c04",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Aston%20Martin.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Aston Martin/2025/aston-martin-amr25.png",
+      "sha256": "2a083c5eecb88dae2bb0f8cb254ec3ac19f02910f314b9c5630ddc873eb294ee",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Aston%20Martin.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2000/sauber-c19.png",
+      "sha256": "1aeb26f744e8896d0aa9f85bda11fcf685b79132fbec30eae425c8cc2009e9d0",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sauber_C19_front-left_2017_Hangar-7.jpg/960px-Sauber_C19_front-left_2017_Hangar-7.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2001/sauber-c20.png",
+      "sha256": "73fcf0da3979cb2c018efcf7c5605e205e340d95b407e666b53224dfdd262d56",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sauber_C20_front-right_2017_Hangar-7.jpg/960px-Sauber_C20_front-right_2017_Hangar-7.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2002/sauber-c21.png",
+      "sha256": "270b3b4e51d6377daf866e27aa7429e0526a365aeb9471e0bd27b8d4c3a35ac0",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sauber_C21-2002.jpg/960px-Sauber_C21-2002.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2003/sauber-c22.png",
+      "sha256": "f3a54c2a8885b0162b3a148c555b22927ef5ced1af42375f201550c88aa30f1b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nick_Heidfeld_2003_Silverstone.jpg/960px-Nick_Heidfeld_2003_Silverstone.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2004/sauber-c23.png",
+      "sha256": "0a449093109e86754b5f8353839715884a4bdd9cce2ad9960b322dd24178b5d4",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sauber_usgp_2004.jpg/960px-Sauber_usgp_2004.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2005/sauber-c24.png",
+      "sha256": "312a5e3bff16cbc9f7c3e6009a4288dc544ce4d5b47ff9949910b44f1ba00835",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Jacques_Villeneuve_2005_Canada.jpg/960px-Jacques_Villeneuve_2005_Canada.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BMW Sauber/2006/bmw-sauber-f1-06.png",
+      "sha256": "826f65903464e77aa76f0578064388c77e91885a516ec8a3ccdb210ccf919858",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Nick_Heidfeld_2006_Brazil.jpg/960px-Nick_Heidfeld_2006_Brazil.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BMW Sauber/2007/bmw-sauber-f1-07.png",
+      "sha256": "6ab5f5461952a71d396a8e9b48e66ba5ca2ce07f9076487dfd992dd4e79dad8e",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Nick_Heidfeld_2007_Britain_2.jpg/960px-Nick_Heidfeld_2007_Britain_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BMW Sauber/2008/bmw-sauber-f1-08.png",
+      "sha256": "f7f140b1f8b7dd42bc3943bd9b4ee1f7911ae4fbd6bce2ebe3fa2a76891a8c0a",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nick_Heidfeld_2008_test.jpg/960px-Nick_Heidfeld_2008_test.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BMW Sauber/2009/bmw-sauber-f1-09.png",
+      "sha256": "d7e0aecf2497369398e74425c94d46bc13367ae7a0c707fb0f3bb0410b0200e8",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kubica_BMW_F1.09.jpg/960px-Kubica_BMW_F1.09.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2010/sauber-c29.png",
+      "sha256": "b8bbc5808a6922ef48f664e4893500cc8b65af86e17b8df608b716a323c615d3",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sauber_Bahrain_2010.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2011/sauber-c30.png",
+      "sha256": "1a5dc28dd81aa5ff00e2c5fdb59669eac61af496dc5978ae4e50aa742616f9cb",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kamui_Kobayashi_%286195664211%29.jpg/960px-Kamui_Kobayashi_%286195664211%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2012/sauber-c31.png",
+      "sha256": "4fce769c0bf17ae89969a92a5c7055e0d73173b48aabc04493170974f2d13b66",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sergio_Perez_2012_Malaysia_FP1.jpg/960px-Sergio_Perez_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2013/sauber-c32.png",
+      "sha256": "e1da51580f346d50ae04fef02e50f276dc2efbe9769a9b6599ff47a71d86e552",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nico_Hulkenberg_2013_Malaysia_FP2.jpg/960px-Nico_Hulkenberg_2013_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2014/sauber-c33.png",
+      "sha256": "b21542dc693670d2aea4267a51ac738c57e5c606e70719ef93f38ff5caa64ace",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Adrian_Sutil_2014_Singapore_FP1.jpg/960px-Adrian_Sutil_2014_Singapore_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2015/sauber-c34.png",
+      "sha256": "d7c9628c674088cc0581ed974017b224ca1aa333a0f578399e08fb9fa498e174",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Raffaele_Marciello_2015_Malaysia_FP1_1.jpg/960px-Raffaele_Marciello_2015_Malaysia_FP1_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2016/sauber-c35.png",
+      "sha256": "f812c22ef195e739cc56113b8c6741d5b09a2b094a75f24c4baae9d926ba91da",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Marcus_Ericsson_2016_Malaysia_FP2_1.jpg/960px-Marcus_Ericsson_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Sauber/2017/sauber-c36.png",
+      "sha256": "01f8a33b2f02aa9c5a5bde9c3ca6c93ee3b21d046d603b25e5660258cb5bd65e",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pascal_Wehrlein_2017_Malaysia_FP2_2.jpg/960px-Pascal_Wehrlein_2017_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Kick Sauber/2024/kick-sauber-c44.png",
+      "sha256": "b98f0943e23f12622786cbbb65aedf7a09fd7218ca74777840c92a2ef09a7f98",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Kick%20Sauber.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Kick Sauber/2025/kick-sauber-c45.png",
+      "sha256": "d501ae80ef3df051a0d88bddfffa66227cc729d1f6be6dc2c6f9f265684374e6",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Kick%20Sauber.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2000/ferrari-f1-2000.png",
+      "sha256": "9c180eb99024fb9624205fa7550f9182ef8713c6e6b12d787ffa9151a5966789",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rubens_Barrichello_2000_Belgian.jpg/960px-Rubens_Barrichello_2000_Belgian.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2003/ferrari-f2003-ga.png",
+      "sha256": "68221e675761e8716f830ebace2a9e9728c3c17b973be98bb4ab8226095cefe4",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Michael_Schumacher_2003_Silverstone_%28cropped%29.jpg/960px-Michael_Schumacher_2003_Silverstone_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2005/ferrari-f2005.png",
+      "sha256": "39a4b0dfdf11f1be0f0f20a46d790fce30301d2e17358dee80cc5b021be8833f",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MichaelSchumacherHO2005.jpg/960px-MichaelSchumacherHO2005.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2006/ferrari-248-f1.png",
+      "sha256": "c7ce5c7ccc2a7ab7081eeb6554fd09abb14c7965090615242662f122f7947c78",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Schumacher_Ferrari_248F1_2006_Brazil.jpg/960px-Michael_Schumacher_Ferrari_248F1_2006_Brazil.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2007/ferrari-f2007.png",
+      "sha256": "0e0575a9d44b1d96aceba3e051c56afb4df5b3337a5fd78512617d59710a1e6b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kimi_Raikkonen_2007_Britain_2.jpg/960px-Kimi_Raikkonen_2007_Britain_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2008/ferrari-f2008.png",
+      "sha256": "4507360faa8b36f91234fa78cab97f3ce61919384db652501c321c2017af6ffb",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Luca_Badoer_2008_test.jpg/960px-Luca_Badoer_2008_test.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2009/ferrari-f60.png",
+      "sha256": "aeb1623a6e9ca777edc370828363ae172d7ad1f6e8e858151de50e9771ac9e7f",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Raikkonen_Spain_2009.jpg/960px-Raikkonen_Spain_2009.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2010/ferrari-f10.png",
+      "sha256": "f5eec7c751d40936825e5f37f39961b8f359909e161b043f697787b071842530",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ferrari_Bahrain_2010.jpg/960px-Ferrari_Bahrain_2010.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2011/ferrari-150-italia.png",
+      "sha256": "cf448fa964ba281aea57194cc2ad9c4b908ff31063a72281dac1bc9bc7cb7ef5",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Fernando_Alonso_%286195537247%29.jpg/960px-Fernando_Alonso_%286195537247%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2012/ferrari-f2012.png",
+      "sha256": "8ac137f928ee40941aa3c96d4c91704986c9766b5e5a13a66ccdfb0452b2ab38",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Fernando_Alonso_2012_Malaysia_FP1.jpg/960px-Fernando_Alonso_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2013/ferrari-f138.png",
+      "sha256": "77e7385c6dd877f3c10a9586dc377abc66e8f8424173798ddffdd10265e1be79",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Fernando_Alonso_2013_Malaysia_FP2.jpg/960px-Fernando_Alonso_2013_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2014/ferrari-f14-t.png",
+      "sha256": "9e7227920db9b749720e2d2d5384e228f13f9dee6a98b8dba21e32c574e23d19",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fernando_Alonso_2014_British_GP_002_%28cropped%29.jpg/960px-Fernando_Alonso_2014_British_GP_002_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2015/ferrari-sf15-t.png",
+      "sha256": "d38356c834f17192f19a6bbf9efdbac12c216aff454b5866f821532bd2e69530",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sebastian_Vettel_2015_Malaysia_FP2_3.jpg/960px-Sebastian_Vettel_2015_Malaysia_FP2_3.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2016/ferrari-sf16-h.png",
+      "sha256": "53680f9d00da7b26adf1783cea8468c8662f4f773976660428b8ee0199296c04",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sebastian_Vettel_2016_Malaysia_FP2_1.jpg/960px-Sebastian_Vettel_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2017/ferrari-sf70h.png",
+      "sha256": "4c07c322de45e34e2b6f19fd500b41e52256ed9b9dd245e8a933cb9956e36509",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sebastian_Vettel_2017_Malaysia_FP2.jpg/960px-Sebastian_Vettel_2017_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2024/ferrari-sf-24.png",
+      "sha256": "5d32550fbc3be7fe8476a1a1ea2cfc7ee258ac1d92f46f5728fd8cf69cab94f2",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Ferrari.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Ferrari/2025/ferrari-sf-25.png",
+      "sha256": "aa1809edadd57e8a6a7f053ab34b21c32dfc77f0bc36997ca697011c6e9cae7e",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Ferrari.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Haas/2016/haas-vf-16.png",
+      "sha256": "35db583e93a9d3daedd44f0dbd7a51345d2517744863c2f463afd0a57835c751",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Romain_Grosjean_2016_Malaysia_FP2_1.jpg/960px-Romain_Grosjean_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Haas/2017/haas-vf-17.png",
+      "sha256": "5da12323b0fa06d3d78a5e7a07c231e65f9518fb71e4edba2b95c97adbf4d97b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kevin_Magnussen_2017_Malaysia_FP2_2.jpg/960px-Kevin_Magnussen_2017_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Haas/2024/haas-vf-24.png",
+      "sha256": "b26b663b884003d81cf876afcd931e12f7808f2749901fbbec16b1f2c7f4a718",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Haas%20F1%20Team.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Haas/2025/haas-vf-25.png",
+      "sha256": "95c20e69a40bf9205eacfa7a78e143121fe42d95ae91c577a859b86ef95be731",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Haas%20F1%20Team.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2000/mclaren-mp4-15.png",
+      "sha256": "f777dfa874a85f06a5b752c21283458311d92373a3b130e3336313ae66003813",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Mika_H%C3%A4kkinen_2000_United_States_Grand_Prix.jpg/960px-Mika_H%C3%A4kkinen_2000_United_States_Grand_Prix.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2001/mclaren-mp4-16.png",
+      "sha256": "96e91ac9d6fca7d4b437a790e64b63851413261706ad2d1870f2237873ebea5b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/McLaren_MP4-16A_2015_McLaren_MP4-16A_shakedown_%2821220157539%29.jpg/960px-McLaren_MP4-16A_2015_McLaren_MP4-16A_shakedown_%2821220157539%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2005/mclaren-mp4-20.png",
+      "sha256": "841a21cf2cf0fc8957fad7bdc254f902bf59bf0b64fb7d8d711599923cee07e5",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pedro_de_la_Rosa_2005_Canadian_GP.jpg/960px-Pedro_de_la_Rosa_2005_Canadian_GP.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2006/mclaren-mp4-21.png",
+      "sha256": "4f44cb0a6a010ac4b4817676bbd59aac58cdf82c5c6085392d063b4c416e8cdc",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Juan_Pablo_Montoya_Canada_2006_%28crop%29.PNG",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2007/mclaren-mp4-22.png",
+      "sha256": "9548ad846c222d54aa0d8c283af6e4592af83345a6e3a455af4fbaf8f352f8d3",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lewis_Hamilton_2007.jpg/960px-Lewis_Hamilton_2007.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2008/mclaren-mp4-23.png",
+      "sha256": "bc57da2fd0f38217821343d1e7f6b962c7fd78824de97f822dcfc8c4b039ef65",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Lewis_Hamilton_2008_China.jpg/960px-Lewis_Hamilton_2008_China.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2009/mclaren-mp4-24.png",
+      "sha256": "247e9c2fba313e3e11300e03053edf0bf3fdf3f76f7f1332177ab4e8304f1211",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hamilton_McLaren_MP4-24.jpg/960px-Hamilton_McLaren_MP4-24.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2010/mclaren-mp4-25.png",
+      "sha256": "b657176ea1e27123d2b0df6fde6c0cd209819acb567b29cf15031dbd21b279a0",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Jenson_Button_Bahrain_2010_cropped.jpg/960px-Jenson_Button_Bahrain_2010_cropped.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2011/mclaren-mp4-26.png",
+      "sha256": "05bdba6a9117b0acbce7ad453ff25cb93e45788a1badf447972edcab5e7a5335",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Jenson_Button_2011_Malaysia_FP2_2.jpg/960px-Jenson_Button_2011_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2012/mclaren-mp4-27.png",
+      "sha256": "3cc5a059f3a16b057bc4dabeba4f7d6eebd13d2b83becebe6fe1e94d3c224dc2",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Lewis_Hamilton_2012_Malaysia_FP1.jpg/960px-Lewis_Hamilton_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2013/mclaren-mp4-28.png",
+      "sha256": "9c9d5c721d8b6f8da0a94aa81ab5943f783c730f57228f510e775785024f6314",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Jenson_Button_2013_Malaysia_FP2_1.jpg/960px-Jenson_Button_2013_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2014/mclaren-mp4-29.png",
+      "sha256": "2af40d0caa3dc2d6b0a43942471fa00c0b3897953a9707c5b7130f606839493d",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mclaren_MP4-29_Jenson_Button_2014_F1_Chinese_GP.jpg/960px-Mclaren_MP4-29_Jenson_Button_2014_F1_Chinese_GP.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2015/mclaren-mp4-30.png",
+      "sha256": "bb231e1107c5a91000aeaccdc71a3cffbe382b902bea43684545c8cec5f15bea",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Jenson_Button_2015_Malaysia_FP2_1.jpg/960px-Jenson_Button_2015_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2016/mclaren-mp4-31.png",
+      "sha256": "2bdf573c8c1a0394db1127d2110c40c9a727004fecf6d87b89132ee4325d5d16",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fernando_Alonso_2016_Malaysia_FP2_1.jpg/960px-Fernando_Alonso_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2017/mclaren-mcl32.png",
+      "sha256": "c76167ab4be67b8203e3a245f7cd51518eb8a1463f4a6e08fa90d6046cb83f1e",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Fernando_Alonso_2017_Malaysia_FP2_1.jpg/960px-Fernando_Alonso_2017_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2024/mclaren-mcl38.png",
+      "sha256": "00578e22598dfd5f4928236b4759298df4db9d0fc038928975bb3facd22a097a",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/McLaren.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/McLaren/2025/mclaren-mcl39.png",
+      "sha256": "4635263a5915fee1c0b87c45798044799291da12f0f7066aaff44c542f18fd4e",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/McLaren.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BAR/2000/bar-002.png",
+      "sha256": "2f41ae284e69731a4d9d1a9b9544363241a7ac5e8daf0b270e0e8ab114c8d5d7",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/BAR_002_Honda_Collection_Hall.jpg/960px-BAR_002_Honda_Collection_Hall.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BAR/2001/bar-003.png",
+      "sha256": "6240d39559c2e58b5e23e9df5161d8321195a24f8ae768824eda189f9672110b",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jacques_Villeneuve_2001_Canada.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BAR/2002/bar-004.png",
+      "sha256": "11d46f9ab558ed15ed50a173896e1ddcfe85d340cb07921ad47c3dbc25fc4184",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/BAR_004_Villeneuve.jpg/960px-BAR_004_Villeneuve.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/BAR/2003/bar-005.png",
+      "sha256": "52c7a4a6bb013552d4b744a22c586a56a49bc21f9db01bd4a5a4e28e6d7db481",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Jenson_Button_2003_Silverstone.jpg/960px-Jenson_Button_2003_Silverstone.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Honda/2006/honda-ra106.png",
+      "sha256": "9e9fbe2e75ce9da951a74fa969210359921967a2d22620e95082da0432c161c1",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rubens_Barrichello_2006_Brazil.jpg/960px-Rubens_Barrichello_2006_Brazil.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Honda/2007/honda-ra107.png",
+      "sha256": "1fbde8ac899c0c2a78c5abe777303aa1e76471e92d58b627ced45fac44bc8c49",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Rubens_Barrichello_2007_Malaysia.jpg/960px-Rubens_Barrichello_2007_Malaysia.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Honda/2008/honda-ra108.png",
+      "sha256": "8d42296912a8986296fac4f82ef7e70a893a8fedc47181d16c0ce6a55f98a34c",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Barrichello_Canada_2008.jpg/960px-Barrichello_Canada_2008.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Brawn/2009/brawn-bgp-001.png",
+      "sha256": "6ca1c4e524ac8f3828b0cea0c2f8ae545042191bb5307fdd93f75dffa1e3e59a",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Button_Spain_2009.jpg/960px-Button_Spain_2009.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2010/mercedes-mgp-w01.png",
+      "sha256": "17a5b75a1cd9bfbdafa0d83488e0276af02874f448db9d1fca40ffa246b13c40",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nico_Rosberg_2010_Bahrain.jpg/960px-Nico_Rosberg_2010_Bahrain.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2011/mercedes-mgp-w02.png",
+      "sha256": "a181c96d7b63fb84519f6ab4ec37db3dbf62a06b9e55c0023ee58e06c7a7ea65",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Michael_Schumacher_%286182900110%29.jpg/960px-Michael_Schumacher_%286182900110%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2012/mercedes-f1-w03.png",
+      "sha256": "c1b1b82e12f4d2df094e5ab598876e9fe3fbeda707c4cb2e0dd90dd690bae208",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nico_Rosberg_2012_Malaysia_FP1.jpg/960px-Nico_Rosberg_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2013/mercedes-f1-w04.png",
+      "sha256": "d9d879243df100345021374d236265b89920df6e812e87a10ce8c4d7f716cea8",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lewis_Hamilton_2013_Malaysia_FP2_1.jpg/960px-Lewis_Hamilton_2013_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2014/mercedes-f1-w05.png",
+      "sha256": "6fa253485a9be08113345dfc9b2b295f7009429477beab24c2f0577be8d18589",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mercedes_F1_W05_Hybrid_%28Lewis_Hamilton%29.jpg/960px-Mercedes_F1_W05_Hybrid_%28Lewis_Hamilton%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2015/mercedes-f1-w06.png",
+      "sha256": "64172f916b680a1f3eb55137f3f1437154b30d888602d134b6c55176eb7635fd",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lewis_Hamilton_2015_Malaysia_FP2_1.jpg/960px-Lewis_Hamilton_2015_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2016/mercedes-f1-w07.png",
+      "sha256": "3ed2580e7f6ed101ac9245f28ffa089a4cb2d26b5a9206a406c8cefadef19b87",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nico_Rosberg_2016_Malaysia_FP2.jpg/960px-Nico_Rosberg_2016_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2017/mercedes-f1-w08.png",
+      "sha256": "c87ab9fbdc00c1647e14ec3de0b50cc18821879c5eb9d62067992027c2406d50",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mercedes-AMG_F1_W08_EQ_Power%2B_%2826495998339%29.jpg/960px-Mercedes-AMG_F1_W08_EQ_Power%2B_%2826495998339%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2024/mercedes-f1-w15.png",
+      "sha256": "055b70733a40547c58d7f0cad3a2a7184fbd26c10ac09fe30e382ad2610eff7b",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Mercedes.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Mercedes/2025/mercedes-f1-w16.png",
+      "sha256": "a779d7fae429c7972382504044dd32979d7a52d5c3436e047a8c939226828cd1",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Mercedes.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Minardi/2000/minardi-m02.png",
+      "sha256": "9a7c77f979518c1a537dbdf084d14444c8d1b1d479fa241533f82cea4c18466c",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Mazzacane_en_Minardi_F1_2000.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Minardi/2002/minardi-ps02.png",
+      "sha256": "1f247c6055dca483b63df72d3debd1206184f1a902a17f11496f39c6c500b13e",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/Webber_2002.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Minardi/2003/minardi-ps03.png",
+      "sha256": "14dd6c2a97a81b85ba15083cf377c7b2ea67d968c19cec3b9f8a9a62b37e9afd",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Justin_Wilson_2003_Silverstone.jpg/960px-Justin_Wilson_2003_Silverstone.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Minardi/2005/minardi-ps04b.png",
+      "sha256": "e81465529a13c564153b9fe11fb95377028a5d8658a902a20150b9c27036c3fc",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Minardi_usgp_2004.jpg/960px-Minardi_usgp_2004.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2006/toro-rosso-str1.png",
+      "sha256": "aa79649a58bad059ded19e4ab082cf8b29039b2eb9f851837d22ba24f35d328f",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Scott_Speed_Canada_2006_%28crop%29.PNG",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2008/toro-rosso-str2b.png",
+      "sha256": "ba8e2a20eaa34ac08cab045f27166d741171e6cce654b37466b6bd1106bb8d3b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vitantonio_Liuzzi_2007_Britain_2.jpg/960px-Vitantonio_Liuzzi_2007_Britain_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2008/toro-rosso-str3.png",
+      "sha256": "a5ef4dcf746506f20d7ec613545d05efe0ca628ccc09f837701850b70f168c0d",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Toro_Rosso_STR3_front-left_2017_Hangar-7.jpg/960px-Toro_Rosso_STR3_front-left_2017_Hangar-7.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2009/toro-rosso-str4.png",
+      "sha256": "546da3423773fd05e6be32ea692c7061c709e5da6a7e5a61267c90e3b740ec22",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bourdais_2009_Spain.jpg/960px-Bourdais_2009_Spain.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2010/toro-rosso-str5.png",
+      "sha256": "a9ae8533f8c7fef3390a46b7f2d20771597d75d545f7ca307f883042fafc9f3b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Toro_Rosso_STR5_Bahrain_2010_%28cropped%29.jpg/960px-Toro_Rosso_STR5_Bahrain_2010_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2011/toro-rosso-str6.png",
+      "sha256": "c0c52363f956f8e2d0d7951f17fbc41330bb46098efdfee47f4957a4c38feb25",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jaime_Alguersuari_%286196188624%29.jpg/960px-Jaime_Alguersuari_%286196188624%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2012/toro-rosso-str7.png",
+      "sha256": "d22c10e04eaaaa0ee9705372fc6b75fa5b2a1bdaa0f763b8d6b2030babaaead2",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Jean-Eric_Vergne_2012_Malaysia_FP1.jpg/960px-Jean-Eric_Vergne_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2013/toro-rosso-str8.png",
+      "sha256": "7a96f178cf70d24f0be2db11413b3125c188d4fbafc79a189ff1509396a9707b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Jean-Eric_Vergne_2013_Malaysia_FP2.jpg/960px-Jean-Eric_Vergne_2013_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2014/toro-rosso-str9.png",
+      "sha256": "708e67542ef17c0d374130f9b4bd2b7c6d11377dcd7836e03719b87e0c6f5f5d",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Daniil_Kvyat_2014_British_GP_002_%28cropped%29.jpg/960px-Daniil_Kvyat_2014_British_GP_002_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2015/toro-rosso-str10.png",
+      "sha256": "6ce98026163ed4d061758c4a82fd85758015061fc3fd0a32d2d6df0141a887d5",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Carlos_Sainz_Jr_2015_Malaysia_FP3_1.jpg/960px-Carlos_Sainz_Jr_2015_Malaysia_FP3_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2016/toro-rosso-str11.png",
+      "sha256": "aa185737227bdb360d0a36f6de62311a50db0fd94bdbc2bb1645cf66dfd85723",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Carlos_Sainz_Jr_2016_Malaysia_FP2_1.jpg/960px-Carlos_Sainz_Jr_2016_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Toro Rosso/2017/toro-rosso-str12.png",
+      "sha256": "fc382d8f865c5cb69493452cbee478ae161b364070b17e993718c816f6e4a627",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Carlos_Sainz_Jr_2017_Malaysia_FP2_2.jpg/960px-Carlos_Sainz_Jr_2017_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/RB/2024/rb-vcarb-01.png",
+      "sha256": "f2b1899015f2c6d1b543f7c0e9dc6d427bc66f6d032ae9af3580f411fe103d40",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/RB.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Racing Bulls/2025/racing-bulls-vcarb-02.png",
+      "sha256": "69a9ddb9487398cab7e477669a16708cea9b5c211aaeed536b79d5158c7e9f59",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Racing%20Bulls.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jaguar/2000/jaguar-r1.png",
+      "sha256": "fc19716b3b7676bacebe3ea1694c00b63dea4ab2b837708d28e9c984c9c64204",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2000_Jaguar_R1_3.0_Front.jpg/960px-2000_Jaguar_R1_3.0_Front.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jaguar/2001/jaguar-r2.png",
+      "sha256": "374eeded7b77367afb37775d3e04a0ad13f98b03d1d45c2ab3e759e1f792ba0e",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Pedro_de_la_Rosa_2001_Canada.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jaguar/2002/jaguar-r3.png",
+      "sha256": "fce1405ff2811134234e8361374eaae33f87f95cbed1ac36d9d921cff2aead23",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jaguar_R3.jpg/960px-Jaguar_R3.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jaguar/2003/jaguar-r4.png",
+      "sha256": "a75961caed845973d2d2ea6b0130042901ec80bbf38c9884f7f3099464d3c292",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ant%C3%B4nio_Pizzonia_2003_Silverstone.jpg/960px-Ant%C3%B4nio_Pizzonia_2003_Silverstone.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Jaguar/2004/jaguar-r5.png",
+      "sha256": "156d986f8ca37cc49895dc497228161601522d4eaabe995ec2a403dab78ed7b0",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Webber_usgp_2004.jpg/960px-Webber_usgp_2004.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2007/red-bull-rb3.png",
+      "sha256": "6ab2b989d88a207ec4248b33e23a2ef3b66f5d63fd5424ded74e772e4c060851",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mark_Webber_2007_Malaysia_%28cropped%29.jpg/960px-Mark_Webber_2007_Malaysia_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2008/red-bull-rb4.png",
+      "sha256": "663eb19105cdf8371179f2083e3c92ce34c39ed914429f74885f416b292c41b5",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/David_Coulthard_-_Toro_Rosso_%284204012255%29.jpg/960px-David_Coulthard_-_Toro_Rosso_%284204012255%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2009/red-bull-rb5.png",
+      "sha256": "73a50bafa68b4ced13b40edcb7cbdaf53f2720c8441840b336af6b46e54a75a1",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Vettel_Spain_2009.jpg/960px-Vettel_Spain_2009.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2010/red-bull-rb6.png",
+      "sha256": "93fbe46928c3ea44b36e5ddcb36dc604a0470a0767d7f9ba21bdc9eb4a605faf",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Vettel_Bahrain_2010_%28cropped%29.jpg/960px-Vettel_Bahrain_2010_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2012/red-bull-rb8.png",
+      "sha256": "62c80bbc9bd7bacf6475a7c0245d7630179852fcc6ed176751c7b2519526ddaf",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sebastian_Vettel_2012_Malaysia_FP1.jpg/960px-Sebastian_Vettel_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2013/red-bull-rb9.png",
+      "sha256": "1a118892613fe3291a92a4e94279ef4ce288e45ad00e3c8d8e0518049fecfc85",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sebastian_Vettel_2013_Malaysia_FP2.jpg/960px-Sebastian_Vettel_2013_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2014/red-bull-rb10.png",
+      "sha256": "2d2a7c73a70bd89bd6fe14dab069786b4e36ac3394b683deaacf91fef253865d",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sebastian_Vettel_2014_China_Race_%28cropped%29.jpg/960px-Sebastian_Vettel_2014_China_Race_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2015/red-bull-rb11.png",
+      "sha256": "a43c45d8eab941a4b5c4ac9d2fa0c5eec07531e676ae5b7803c8be4632189a63",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Daniel_Ricciardo_b.jpg/960px-Daniel_Ricciardo_b.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2016/red-bull-rb12.png",
+      "sha256": "d7056b041f62e258de48e5d1a78546398efbfb96beefc0875c49d4ff1d396ffb",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Max_Verstappen_2016_Malaysia_FP2.jpg/960px-Max_Verstappen_2016_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2017/red-bull-rb13.png",
+      "sha256": "4bd3e1dc8eda17814388e8c4e9d4b9457d46dc7002f0e46e88e2b343f797c6be",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Daniel_Ricciardo_2017_Malaysia_FP1.jpg/960px-Daniel_Ricciardo_2017_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2024/red-bull-rb20.png",
+      "sha256": "a5e0983f117dab3f004b1ba8345a6918d8d437dc9f2d1ce2850cf907d972ba37",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Red%20Bull%20Racing.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Red Bull Racing/2025/red-bull-rb21.png",
+      "sha256": "85e9f769c38c1026206b98a5a8a32a936fc95c27ab9272ef306be2b52a564e21",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Red%20Bull%20Racing.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2000/williams-fw22.png",
+      "sha256": "ce9edf7946dc512e6a990d6ff551530ed2688c479c11cfbbb85ea92a68ef785b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Williams_FW22_front-left_2017_Williams_Conference_Centre.jpg/960px-Williams_FW22_front-left_2017_Williams_Conference_Centre.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2001/williams-fw23.png",
+      "sha256": "206e7d327b4adafd7e1f44a55e935dbe75f3034a302c60bfa1cb7173edcf2ebb",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ralf_Schumacher_2001_Canada.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2002/williams-fw24.png",
+      "sha256": "cb34c11a6caa967ddb069212ef501bab77b4de5797738464c5629f16908d680a",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Williams_FW24.jpg/960px-Williams_FW24.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2003/williams-fw25.png",
+      "sha256": "13752c41284a0cc87a2eeedf272030efc26836a2836e3f6eee67c35d1865be84",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ralf_Schumacher_2003_Silverstone.jpg/960px-Ralf_Schumacher_2003_Silverstone.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2004/williams-fw26.png",
+      "sha256": "118acba709d769c29662ebbfcbf2d44caa585be7e21b43dccbdd54cb9003b239",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Montoya_2004_Canada.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2005/williams-fw27.png",
+      "sha256": "7d92018bf1f27efbd6a162b4d0698b142420735271d321172b64d820c43cc81e",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Nick_Heidfeld_Canadian_Grand_Prix_2005.jpg/960px-Nick_Heidfeld_Canadian_Grand_Prix_2005.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2006/williams-fw28.png",
+      "sha256": "ecc7fd9a0b95db600f812df049e436dbc7bbfd8e97ae048a9223e44d632b14b9",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nico_Rosberg_2006_Canada_2.jpg/960px-Nico_Rosberg_2006_Canada_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2007/williams-fw29.png",
+      "sha256": "85d745da50a6e14de8f93ccf8cf6cb9a89d54963097065f1d57807ef1ed8c144",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nico_Rosberg_2007_Britain.jpg/960px-Nico_Rosberg_2007_Britain.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2008/williams-fw30.png",
+      "sha256": "467df4a1fc7e7dfb0ac58b33eb9aaf0976ae8d2b4506f6a1e859e2966d4232a3",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kazuki_Nakajima_2008_Britain.jpg/960px-Kazuki_Nakajima_2008_Britain.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2009/williams-fw31.png",
+      "sha256": "8fe952d7cd63c215b1726b3d2ae555255e3b3c597784478af8d95cee7a5b91ab",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Nakajima_2009_Spain.jpg/960px-Nakajima_2009_Spain.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2010/williams-fw32.png",
+      "sha256": "18b7842a5793f34285bd046bb954a66d538e17d98fa52d3663e8bb1754c57386",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Barrichello_Malaysian_GP_2010_%28cropped%29.jpg/960px-Barrichello_Malaysian_GP_2010_%28cropped%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2011/williams-fw33.png",
+      "sha256": "fe48ee4416f15ad68b6b52b9124fd3794fbe1c046db9b7c044158115a8fe37d9",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Rubens_Barrichello_%286196180836%29.jpg/960px-Rubens_Barrichello_%286196180836%29.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2012/williams-fw34.png",
+      "sha256": "c65d0e8552fb28efd42d1668a70c07d5868250ba5d065a5d55af81a79386c679",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pastor_Maldonado_2012_Malaysia_FP1.jpg/960px-Pastor_Maldonado_2012_Malaysia_FP1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2013/williams-fw35.png",
+      "sha256": "2acdc44bc81f7824f332b0ae006507c6ada383bc977db93a318672060937cd03",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pastor_Maldonado_2013_Malaysia_FP2_1.jpg/960px-Pastor_Maldonado_2013_Malaysia_FP2_1.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2014/williams-fw36.png",
+      "sha256": "66a0edcbaffa22e850c23355eaabd35d9d5ccb5120a5c22b8d2592c0cfd46f92",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Felipe_Massa_2014_British_GP_013.jpg/960px-Felipe_Massa_2014_British_GP_013.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2015/williams-fw37.png",
+      "sha256": "b4bfcadded049a14f2331a6f9f2b36222c9dedfef95892b9025d3c992fb9cab3",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Felipe_Massa_2015_Malaysia_FP3.jpg/960px-Felipe_Massa_2015_Malaysia_FP3.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2016/williams-fw38.png",
+      "sha256": "8337f332ed66be5a3d4beba1d3497d836677665eb8f9e7278d9603bfab43592c",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Felipe_Massa_2016_Malaysia_FP2.jpg/960px-Felipe_Massa_2016_Malaysia_FP2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2017/williams-fw40.png",
+      "sha256": "1ab6741cca44f43f82b040bc8dc9da0e64252cae0e1494af3b3301152ff18c2b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Felipe_Massa_2017_Malaysia_FP2_2.jpg/960px-Felipe_Massa_2017_Malaysia_FP2_2.jpg",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2024/williams-fw46.png",
+      "sha256": "8b94c28bf717dac10f64d50eb8c71bfafd9916f719b04447be0d2b3dda367534",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2024/main/images/cars/Williams.webp",
+      "status": "downloaded"
+    },
+    {
+      "path": "cars/Williams/2025/williams-fw47.png",
+      "sha256": "3884f692d8390f9cfdbb87dff00055a232e18c7f2984cb2e70222d5f34c05fac",
+      "source": "https://raw.githubusercontent.com/TracingInsights/2025/main/images/cars/Williams.webp",
+      "status": "downloaded"
+    }
+  ]
+}
