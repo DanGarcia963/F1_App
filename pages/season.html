@@ -721,6 +721,7 @@ document.getElementById("seasonPage").addEventListener("click",()=>{
     }
 
     async function obtenerFotoPiloto(nombrePiloto, anio) {
+  if(window.F1Media)return window.F1Media.driver(nombrePiloto,anio);
   // Normaliza el nombre para que coincida con la carpeta
   const nombreCarpeta = nombrePiloto.trim();
   const extensiones = ['png'];
@@ -736,6 +737,7 @@ document.getElementById("seasonPage").addEventListener("click",()=>{
 }
 
     async function obtenerFotoEquipo(nombreEquipo) {
+  if(window.F1Media)return window.F1Media.team(nombreEquipo);
   // Normaliza el nombre para que coincida con la carpeta
   const nombreImagen = nombreEquipo;
   const extensiones = ['png'];

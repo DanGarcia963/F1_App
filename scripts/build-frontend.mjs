@@ -43,7 +43,7 @@ const pages = fs.readdirSync(pagesDir).filter(name => name.endsWith('.html')).so
 for (const name of pages) {
   let html = fs.readFileSync(path.join(pagesDir, name), 'utf8');
   html = html.replace(/href=(["'])styles\/style\.css\1/g, 'href="/styles/style.css"');
-  html = html.replace(/<\/head>/i, '<script src="/assets/manifest.js"></script><script src="/f1-media.js"></script><link rel="stylesheet" href="/styles/f1-dashboard.css"></head>');
+  html = html.replace(/<\/head>/i, '<script src="/assets/manifest.js"></script><script src="/f1-media.js"></script></head>');
   if (name !== 'repeticiones.html') {
     // Keep existing script bindings, but add the global responsive Paddock skin.
     html = html.replaceAll('/Logos/LogoF1.png', '/Logos/F1.png');
@@ -51,6 +51,7 @@ for (const name of pages) {
       '<link rel="stylesheet" href="/styles/f1-premium.css"><script src="/f1-ui.js" defer></script><script src="/f1-dashboard.js" defer></script></head>');
     html = html.replace(/<head\b[^>]*>/i, match => match + '\n  <script src="/admin-fetch.js"></script>');
   }
+  html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/styles/f1-dashboard.css"></head>');
   // Only the diagnostic page receives the public backend origin (no secrets).
   if (name === 'diagnostico.html') {
     html = html.replaceAll('__F1_BACKEND_ORIGIN__', backendUrl.origin);

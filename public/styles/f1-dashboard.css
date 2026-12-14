@@ -13,7 +13,7 @@ body.fd-shell{background:var(--fd-bg)!important;font-family:system-ui,-apple-sys
 .fd-shell .fd-hero .f1-meta{display:none}
 .fd-shell .fd-hero::after{font-size:130px}
 .fd-shell main{width:100%;padding:18px 18px 90px!important;max-width:1800px!important}
-.fd-shell main section,.fd-shell .driver-panel,.fd-shell body>.grid section{min-width:0}
+.fd-shell main section,.fd-shell .driver-panel,body.fd-shell>.grid section{min-width:0}
 .fd-shell :is(#WDCSection,#WCCSection,#GPSection,.driver-panel,.gp-summary-card,.gp-history-section){background:var(--fd-card)!important;border:1px solid var(--fd-line)!important;border-radius:12px!important;box-shadow:none!important}
 .fd-shell :is(#WDCSection,#WCCSection,#GPSection)::before{display:none}
 .fd-shell :is(#gridWDC,#gridWCC){display:grid!important;grid-template-columns:minmax(0,1fr)!important;max-height:none!important;overflow:visible!important;padding:0!important;gap:4px!important}
@@ -84,3 +84,11 @@ body.fd-shell{background:var(--fd-bg)!important;font-family:system-ui,-apple-sys
  .fd-shell .f1-mobile-dock a{min-width:52px}
 }
 @media(prefers-reduced-motion:reduce){.fd-shell *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Replay retains its dedicated controller, with the same compact surface treatment. */
+body:has(#race):has(#track):has(#tower){background:#0c1017!important;color:#f4f7fc;font-family:system-ui,sans-serif}
+body:has(#race):has(#track):has(#tower) main{max-width:1400px;margin:auto;padding:20px clamp(12px,3vw,36px)}
+body:has(#race):has(#track):has(#tower) .panel{background:#151c27!important;border:1px solid #2a3443!important;border-radius:12px!important;box-shadow:none}
+body:has(#race):has(#track):has(#tower) :is(button,select){border-radius:8px}
+.fd-shell #driverMediaGallery{min-height:190px}
+.fd-shell .fd-gallery-track:focus-visible{outline:2px solid #f4434c;outline-offset:2px}

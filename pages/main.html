@@ -350,7 +350,7 @@
     currentYear=Number(actual.anio);
     $('anio').textContent=String(currentYear);
     const live=document.querySelector('.f1-live-chip');
-    if(live)live.textContent=currentYear+' / F1';
+    if(live)live.textContent=currentYear+' / '+(idCategoria==='1'?'F1':'CAT. '+idCategoria);
     const paths=[
       '/api/granPremio/obtenerGPTemporada/'+idCategoria+'/'+currentYear,
       '/api/granPremio/obtenerWDCPorAnio/'+idCategoria+'/'+currentYear,
@@ -363,7 +363,7 @@
       try{const gps=list(g.value,'grandes premios');renderGPs(gps);renderNextGP(gps);}
       catch(e){console.error(e);errorIn('gridGPs','el calendario');}
     }else {console.error(g.reason);errorIn('gridGPs','el calendario');}
-    window.dispatchEvent(new CustomEvent('f1:season-data',{detail:{year:currentYear,category:idCategoria,calendar:g.status==='fulfilled'&&Array.isArray(g.value)?g.value:null,drivers:d.status==='fulfilled'&&Array.isArray(d.value)?d.value:null,teams:c.status==='fulfilled'&&Array.isArray(c.value)?c.value:null}}));
+    if(typeof window.dispatchEvent==='function'&&typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('f1:season-data',{detail:{year:currentYear,category:idCategoria,calendar:g.status==='fulfilled'&&Array.isArray(g.value)?g.value:null,drivers:d.status==='fulfilled'&&Array.isArray(d.value)?d.value:null,teams:c.status==='fulfilled'&&Array.isArray(c.value)?c.value:null}}));
     if(d.status==='fulfilled'){
       try{renderStandings(list(d.value,'pilotos'),'driver');}
       catch(e){console.error(e);errorIn('gridWDC','los pilotos');}

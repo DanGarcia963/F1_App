@@ -3,7 +3,7 @@
 'use strict';
 const entries=Array.isArray(window.F1_ASSETS)?window.F1_ASSETS:[];
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-const alias={alexalbon:'alexanderalbon',andreakimiantonelli:'kimiantonelli',carlossainz:'carlossainzjr',checoperez:'sergioperez',redbullracing:'redbull',rb:'racingbulls'};
+const alias={alexalbon:'alexanderalbon',andreakimiantonelli:'kimiantonelli',carlossainz:'carlossainzjr',checoperez:'sergioperez',redbullracing:'redbull'};
 const key=s=>alias[norm(s)]||norm(s);
 const list=(kind,name)=>entries.filter(e=>e.kind===kind&&key(e.name)===key(name));
 const pick=(items,predicate)=>items.find(predicate)?.url||null;

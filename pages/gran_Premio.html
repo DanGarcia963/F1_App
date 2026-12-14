@@ -853,6 +853,7 @@ console.log()
   });
 
     async function obtenerFotoPiloto(nombrePiloto, anio) {
+  if(window.F1Media)return window.F1Media.driver(nombrePiloto,anio);
   // Normaliza el nombre para que coincida con la carpeta
   const nombreCarpeta = nombrePiloto.trim();
   const extensiones = ['png'];

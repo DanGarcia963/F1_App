@@ -255,6 +255,7 @@
     <script>
 
       async function obtenerFotoPiloto(nombrePiloto, anio) {
+  if(window.F1Media)return window.F1Media.driver(nombrePiloto,anio);
         // Normaliza el nombre para que coincida con la carpeta
         const nombreCarpeta = nombrePiloto.trim();
         const extensiones = ['png'];
@@ -270,6 +271,7 @@
       }
 
       async function obtenerFotoEquipo(nombreEquipo) {
+  if(window.F1Media)return window.F1Media.team(nombreEquipo);
         // Normaliza el nombre para que coincida con la carpeta
         const nombreImagen = nombreEquipo.trim();
         const extensiones = ['png'];
@@ -421,7 +423,7 @@
         if (!mono) return;
         console.log(mono.anio, mono.F1_Car)
         document.getElementById('nombreMonoplaza').textContent = `${mono.register_name} ${mono.anio} ${mono.F1_Car}`;
-        imgMUrl=window.F1Media?.car(infoEquipo.nombre,mono.F1_Car,mono.anio)||await obtenerFotoMonoplaza(infoEquipo.nombre,mono.F1_Car);
+        imgMUrl=window.F1Media ? window.F1Media.car(infoEquipo.nombre,mono.F1_Car,mono.anio) : await obtenerFotoMonoplaza(infoEquipo.nombre,mono.F1_Car);
         const imgElement=document.getElementById("monoplazaImg");
         let notice=document.getElementById('localCarNotice');
         if(!notice){notice=document.createElement('p');notice.id='localCarNotice';notice.className='fd-media-empty';imgElement.after(notice);}

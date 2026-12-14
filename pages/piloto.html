@@ -213,8 +213,8 @@
   <script>
 
     async function obtenerFotoPiloto(nombrePiloto) {
+  if(window.F1Media)return window.F1Media.driver(nombrePiloto);
   // Normaliza el nombre para que coincida con la carpeta
-  const local=window.F1Media?.driver(nombrePiloto); if(local)return local;
   const nombreCarpeta = nombrePiloto.trim();
   const extensiones = ['jpg', 'png', 'jpeg', 'webp','avif'];
   for (let ext of extensiones) {
@@ -244,6 +244,7 @@
     }
 
     async function obtenerFotoEquipo(nombreEquipo) {
+  if(window.F1Media)return window.F1Media.team(nombreEquipo);
       // Normaliza el nombre para que coincida con la carpeta
       const nombreImagen = nombreEquipo.trim();
       const extensiones = ['png'];

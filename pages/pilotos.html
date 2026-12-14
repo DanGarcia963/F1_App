@@ -350,6 +350,7 @@ document.getElementById("seasonPage").addEventListener("click",()=>{
         });
 
     async function obtenerFotoPiloto(nombrePiloto) {
+  if(window.F1Media)return window.F1Media.driver(nombrePiloto);
   // Normaliza el nombre para que coincida con la carpeta
   const nombreCarpeta = nombrePiloto.trim();
   const extensiones = ['jpg', 'png', 'jpeg', 'webp', 'avif'];
@@ -389,7 +390,7 @@ document.getElementById("seasonPage").addEventListener("click",()=>{
         gridpilotos.innerHTML = '';
           for (let i = 0; i < pilotos.length; i++) {
           const p = pilotos[i];
-        const imgUrl = '/Driver_photos/'+encodeURIComponent(p.nombre_completo)+'/driver.webp';
+        const imgUrl = window.F1Media ? window.F1Media.driver(p.nombre_completo) : '/Driver_photos/'+encodeURIComponent(p.nombre_completo)+'/driver.webp';
         const cardDriver = document.createElement('div');
 
         cardDriver.className =`group bg-neutral-900 rounded-xl overflow-hidden shadow-lg border border-neutral-700 transition-all duration-500 cursor-pointer relative`
