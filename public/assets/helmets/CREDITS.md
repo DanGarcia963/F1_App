@@ -1,0 +1,26 @@
+# Cascos de Fórmula 1 · 2026
+
+[Galería de Sky Sport Italia](https://sport.sky.it/formula-1/2026/01/19/f1-2026-caschi-piloti) · Fotografías de presentación de la temporada.
+
+- Charles Leclerc · [Instagram @charles_leclerc](https://sport.sky.it/assets/images/cd84f15932a2145a386ed5ac375a734b2675053b/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_leclerc_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Lewis Hamilton · [Instagram @scuderiaferrari](https://sport.sky.it/assets/images/e4466b8a3f7555626d90dcf1e575973691707e1e/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_scuderiaferrari_hamilton_casco.jpg?im=Resize%2Cwidth%3D480)
+- Andrea Kimi Antonelli · [Instagram @mercedesamgf1](https://sport.sky.it/assets/images/04fb9963d826b3b9152620f45ee18e657aa0adec/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_mercedes_antonelli_casco.jpg?im=Resize%2Cwidth%3D480)
+- George Russell · [Instagram @mercedesamgf1](https://sport.sky.it/assets/images/23e1d6242da5f9c3c75bd30efc907af6f05d9e57/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_mercedes_russell_casco.jpg?im=Resize%2Cwidth%3D480)
+- Lando Norris · [Instagram @mclarenf1](https://sport.sky.it/assets/images/2a482f9a8f5e514e70ffcc3c2f19776fd5bd4669/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_mclarenf1_casco_norris.jpg?im=Resize%2Cwidth%3D480)
+- Oscar Piastri · [Instagram @oscarpiastri](https://sport.sky.it/assets/images/359ff114b07ba49ebaaee0a15b7c26e248b6ee52/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_piastri_casco.jpg?im=Resize%2Cwidth%3D480)
+- Max Verstappen · [Instagram @redbullracing](https://sport.sky.it/assets/images/d502f83631b533dca6d5a708c953d957d2f9128b/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_verstappen_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Isack Hadjar · [Instagram @isackhadjar](https://sport.sky.it/assets/images/a7deba9de63e1272470ec285b390c838ee6a57f3/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_hadjar_casco.jpg?im=Resize%2Cwidth%3D480)
+- Valtteri Bottas · [Instagram @valtteribottas](https://sport.sky.it/assets/images/56fd0b3f4b276ec2014d3af6994a239ba3b901c7/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_bottas_casco_2026_gallery.jpg?im=Resize%2Cwidth%3D480)
+- Sergio Pérez · [X @SChecoPerez](https://sport.sky.it/assets/images/ab22927f0a84fe7fcf634f1947bb10a09c621db3/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/perez_x_casco.jpg?im=Resize%2Cwidth%3D480)
+- Nico Hülkenberg · [Instagram @hulkhulkenberg](https://sport.sky.it/assets/images/2ce18180653f5e650e65d1852df8b882fa84e232/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_hulkenberg_combo.jpg?im=Resize%2Cwidth%3D480)
+- Gabriel Bortoleto · [Instagram @gabrielbortoleto_](https://sport.sky.it/assets/images/189dbbb1312d4e204f44eab6a0c6d955000d9f10/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_bortoleto.jpg?im=Resize%2Cwidth%3D480)
+- Carlos Sainz Jr · [Instagram @williamsf1official](https://sport.sky.it/assets/images/1615adb49f86aeb0cef469664acd54c57a485520/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_sainz_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Alex Albon · [Instagram @alex_albon](https://sport.sky.it/assets/images/c7769876fe7a05236657ee978125030f1160e678/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/alex_albon_ig_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Fernando Alonso · [Instagram @fernandoalo_oficial](https://sport.sky.it/assets/images/cfd3ae9773bbaabe4be1721b0db64dba13f548dc/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_alonso_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Lance Stroll · [Instagram @astonmartinf1](https://sport.sky.it/assets/images/6c20d6acdf46e79996c25d7bb7270f9556c674fc/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_stroll_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Pierre Gasly · [Instagram @pierregasly](https://sport.sky.it/assets/images/19362fc46b7857c3b30c55b156c15b7d84a5c5ed/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_gasly_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Franco Colapinto · [Instagram @alpinef1team](https://sport.sky.it/assets/images/8017e33170a10ee1e5e33e6449bb2cf0d62e7a3e/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_alpine_colapinto_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Esteban Ocon · [Instagram @estebanocon](https://sport.sky.it/assets/images/f6519e41d48b259989fbc0e4d0483e84158e1966/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_ocon_casco.jpg?im=Resize%2Cwidth%3D480)
+- Oliver Bearman · [Instagram @olliebearman](https://sport.sky.it/assets/images/8793990bf2c1c736d4151725b8e3cb8907620520/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_bearman_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Liam Lawson · [Instagram @visacashapprb](https://sport.sky.it/assets/images/bb6439744431e20af7c0c995b59bf8dd04a1d5fb/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_lawson_casco_2026.jpg?im=Resize%2Cwidth%3D480)
+- Arvid Lindblad · [Instagram @visacashapprb](https://sport.sky.it/assets/images/717828cb0ddf712ee21be96a6c509cee909e506f/skysport/it/motori/formula-1/2026/01/19/f1-2026-caschi-piloti/ig_lindblad_casco_2026.jpg?im=Resize%2Cwidth%3D480)

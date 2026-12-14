@@ -17,13 +17,16 @@ export function publishAssets(root,output){
     walk(dir,full=>{
       const rel=path.relative(dir,full).split(path.sep);
       if(!filter(rel))return;
-      const target=[kind,...rel];
+      // Historic helmets live inside the portrait tree. Keep the two indexes separate.
+      const legacyHelmet=kind==='drivers' && rel.length===3 && /^helmets?$/i.test(rel[1]);
+      const assetKind=legacyHelmet?'helmets':kind;
+      const target=legacyHelmet?[assetKind,rel[0],rel[2]]:[kind,...rel];
       const out=path.join(dest,...target);
       fs.mkdirSync(path.dirname(out),{recursive:true});
       if(path.resolve(full)!==path.resolve(out))fs.copyFileSync(full,out);
       const file=rel.at(-1).replace(ext,'');
       const name=rel.length>1?rel[0]:file;
-      const item={kind,name,file,url:'/assets/'+target.map(encodeURIComponent).join('/')};
+      const item={kind:assetKind,name,file,url:'/assets/'+target.map(encodeURIComponent).join('/')};
       if(/^\d{4}$/.test(file))item.year=Number(file);
       if(kind==='cars'&&rel.length>=3&&/^\d{4}$/.test(rel[1]))item.year=Number(rel[1]);
       const existing=entries.findIndex(x=>x.url===item.url);

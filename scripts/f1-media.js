@@ -4,7 +4,7 @@
 const entries=Array.isArray(window.F1_ASSETS)?window.F1_ASSETS:[];
 const catalog=Array.isArray(window.F1_CARS?.records)?window.F1_CARS.records:[];
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-const alias={alexalbon:'alexanderalbon',andreakimiantonelli:'kimiantonelli',carlossainz:'carlossainzjr',checoperez:'sergioperez',redbullracing:'redbull',haasf1team:'haas',audirevolutf1team:'audi',cadillacf1team:'cadillac',visacashappracingbulls:'racingbulls',racingbullsf1team:'racingbulls',mercedesamgpetronasf1team:'mercedes',scuderiaferrari:'ferrari'};
+const alias={olliebearman:'oliverbearman',alexalbon:'alexanderalbon',andreakimiantonelli:'kimiantonelli',carlossainz:'carlossainzjr',checoperez:'sergioperez',redbullracing:'redbull',haasf1team:'haas',audirevolutf1team:'audi',cadillacf1team:'cadillac',visacashappracingbulls:'racingbulls',racingbullsf1team:'racingbulls',mercedesamgpetronasf1team:'mercedes',scuderiaferrari:'ferrari'};
 const key=s=>alias[norm(s)]||norm(s);
 const list=(kind,name)=>entries.filter(e=>e.kind===kind&&key(e.name)===key(name));
 const pick=(items,predicate)=>{const matches=items.filter(predicate);return (matches.find(e=>e.url.endsWith('.png'))||matches[0])?.url||null;};
@@ -45,9 +45,9 @@ function renderGallery(root,name){
   const unique=[...new Set(items.map(e=>e.year||'portrait'))].map(k=>items.find(e=>(e.year||'portrait')===k&&e.url.endsWith('.png'))||items.find(e=>(e.year||'portrait')===k));
   if(!unique.length)stage.append(el('p','fd-media-empty',current==='helmets'?'Aún no hay cascos con temporada verificada.':'No hay retratos locales disponibles.'));
   for(const e of unique){
-    const card=el('figure','fd-media-card');const img=el('img');img.src=e.url;img.alt=name+(e.year?' · '+e.year:' · retrato sin año');img.loading='lazy';img.decoding='async';
+    const card=el('figure','fd-media-card');const img=el('img');img.src=e.url;img.alt=(current==='helmets'?'Casco de ':'')+name+(e.year?' · '+e.year:' · retrato sin año');img.loading='lazy';img.decoding='async';
     img.onerror=()=>{img.remove();card.prepend(el('p','fd-media-empty','Imagen no disponible'));};
-    card.append(img,el('figcaption','',e.year?String(e.year):'Retrato · año sin confirmar'));stage.append(card);
+    card.append(img,el('figcaption','',e.year?(current==='helmets'?'Casco · ':'')+e.year:'Retrato · año sin confirmar'));stage.append(card);
   }
   stage.scrollLeft=0;prev.disabled=next.disabled=unique.length<2;
   tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===current)));
@@ -58,6 +58,23 @@ function renderGallery(root,name){
  prev.onclick=()=>stage.scrollBy({left:-Math.max(180,stage.clientWidth*.72),behavior:'smooth'});
  next.onclick=()=>stage.scrollBy({left:Math.max(180,stage.clientWidth*.72),behavior:'smooth'});
  controls.append(tabs,prev,next);root.append(controls,stage);draw();
+ const preview=document.getElementById('driverHelmet');
+ if(preview){
+   const latest=list('helmets',name).filter(e=>e.year).sort((a,b)=>b.year-a.year)[0];
+   preview.replaceChildren();
+   preview.hidden=!latest;
+   if(!latest)return;
+   const img=el('img');
+   img.alt='Casco de '+name;
+   img.onerror=()=>{preview.hidden=true;};
+   img.src=latest.url;
+   preview.append(img,el('span','','Casco · '+latest.year+' ↗'));
+   preview.onclick=()=>{
+     current='helmets';draw();
+     stage.focus({preventScroll:true});
+     root.scrollIntoView({block:'center'});
+   };
+ }
 }
 
 function renderCarArchive(root,name){

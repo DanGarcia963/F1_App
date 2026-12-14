@@ -101,3 +101,8 @@ body:has(#race):has(#track):has(#tower) :is(button,select){border-radius:8px}
 .fd-car-credit{font-size:10px;color:var(--fd-muted);font-weight:400;overflow-wrap:anywhere}
 .fd-car-card a{font-size:11px;text-decoration:underline}
 .fd-car-year{padding:8px 12px;background:#101721;border:1px solid var(--fd-line);border-radius:7px;flex:1;max-width:230px}
+
+#driverHelmet:not([hidden]){display:block;width:min(100%,176px);margin:14px auto 0;overflow:hidden;border:1px solid var(--fd-line);border-radius:10px;background:#101721;color:#fff;cursor:pointer}
+#driverHelmet:hover,#driverHelmet:focus-visible{border-color:#ff3939}
+#driverHelmet img{width:100%;display:block;aspect-ratio:8/5;object-fit:contain}
+#driverHelmet span{display:block;padding:6px;font-size:12px;font-weight:700}

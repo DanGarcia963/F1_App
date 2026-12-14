@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync,mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
+import {readdirSync,existsSync,readFileSync,mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {runInNewContext} from 'node:vm';
@@ -27,4 +27,17 @@ test('build indexes actual assets and preserves year and local URL',()=>{
   assert.equal(list.length,1);assert.equal(list[0].year,2026);
   assert.equal(list[0].url,'/assets/drivers/Alex%20Albon/2026.png');
  }finally{rmSync(root,{recursive:true,force:true});}
+});
+test('legacy helmets stay out of portraits and the 2026 grid has 22 local helmets',()=>{
+ const tmp=mkdtempSync(path.join(tmpdir(),'helmets-'));
+ try{
+  const root=new URL('../public/assets/helmets/',import.meta.url);
+  const old=path.join(tmp,'Driver_photos','Sergio Pérez','helmet');
+  mkdirSync(old,{recursive:true});
+  writeFileSync(path.join(old,'2024.png'),'fixture');
+  const photos=publishAssets(tmp,path.join(tmp,'dist'));
+  assert.deepEqual(photos.map(e=>[e.kind,e.year,e.url]),[['helmets',2024,'/assets/helmets/Sergio%20P%C3%A9rez/2024.png']]);
+  const folders=readdirSync(root,{withFileTypes:true}).filter(d=>d.isDirectory()&&existsSync(new URL(d.name+'/2026.jpg',root)));
+  assert.equal(folders.length,22);
+ }finally{rmSync(tmp,{recursive:true,force:true});}
 });
