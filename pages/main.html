@@ -228,10 +228,12 @@
     img.loading = 'lazy';
     img.decoding = 'async';
     const candidates = kind === 'driver'
-      ? [String(currentYear)+'.png','2025.png','driver.jpg','driver.webp']
+      ? [String(currentYear)+'.png','driver.jpg','driver.webp']
         .map(file => '/Driver_photos/'+encodeURIComponent(filename)+'/'+encodeURIComponent(file))
         .concat(['/Driver_photos/default.png'])
       : ['/Team_photos/'+encodeURIComponent(filename)+'.png'];
+    const local=kind==='driver'?window.F1Media?.driver(filename,currentYear):window.F1Media?.team(filename);
+    if(local)candidates.unshift(local);
     let index=0;
     img.onerror = () => {
       index++;
@@ -291,7 +293,10 @@
       info.append(create('span','text-sm text-neutral-400',
         Number.isFinite(score)?score.toLocaleString('es-MX')+' pts':'—'));
       row.append(info);
-      card.append(row);
+      const leader=Number(items[0]?.puntos_totales||0);
+      const gap=leader-score;
+      const delta=create('span','fd-points-gap',i===0?'Líder':(Number.isFinite(gap)&&gap>=0?'−'+gap.toLocaleString('es-MX'):'—'));
+      row.append(delta);card.append(row);
     }
   }
   function renderNextGP(gps) {
@@ -358,6 +363,7 @@
       try{const gps=list(g.value,'grandes premios');renderGPs(gps);renderNextGP(gps);}
       catch(e){console.error(e);errorIn('gridGPs','el calendario');}
     }else {console.error(g.reason);errorIn('gridGPs','el calendario');}
+    window.dispatchEvent(new CustomEvent('f1:season-data',{detail:{year:currentYear,category:idCategoria,calendar:g.status==='fulfilled'&&Array.isArray(g.value)?g.value:null,drivers:d.status==='fulfilled'&&Array.isArray(d.value)?d.value:null,teams:c.status==='fulfilled'&&Array.isArray(c.value)?c.value:null}}));
     if(d.status==='fulfilled'){
       try{renderStandings(list(d.value,'pilotos'),'driver');}
       catch(e){console.error(e);errorIn('gridWDC','los pilotos');}

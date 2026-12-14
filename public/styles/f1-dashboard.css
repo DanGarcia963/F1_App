@@ -1,0 +1,86 @@
+/* Dashboard visual refresh. Scoped to existing markup and independent of API. */
+:root{--fd-bg:#0c1017;--fd-card:#151c27;--fd-line:#2a3443;--fd-muted:#aab7c7;--fd-accent:#f4434c}
+body.fd-shell{background:var(--fd-bg)!important;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.fd-shell::before,.fd-shell::after{display:none}
+.fd-sidebar{display:none}
+.fd-skip{position:fixed;left:12px;top:-90px;z-index:9999;background:#fff;color:#10151e;padding:12px;border-radius:6px}
+.fd-skip:focus{top:8px}
+.fd-shell .fd-hero{min-height:0!important;border-radius:12px!important;background:linear-gradient(110deg,#1b2534,#111721)!important;box-shadow:none!important;margin:18px auto 0!important}
+.fd-shell .fd-hero .f1-hero-content{min-height:0;padding:22px 26px;max-width:100%}
+.fd-shell .fd-hero .f1-title{font:800 clamp(27px,3.1vw,44px)/1.1 system-ui,sans-serif;letter-spacing:-.045em;text-transform:none;margin:6px 0}
+.fd-shell .fd-hero .f1-kicker,.fd-overline{font:700 10px/1.4 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--fd-muted)}
+.fd-shell .fd-hero .f1-desc{font-size:13px;line-height:1.5}
+.fd-shell .fd-hero .f1-meta{display:none}
+.fd-shell .fd-hero::after{font-size:130px}
+.fd-shell main{width:100%;padding:18px 18px 90px!important;max-width:1800px!important}
+.fd-shell main section,.fd-shell .driver-panel,.fd-shell body>.grid section{min-width:0}
+.fd-shell :is(#WDCSection,#WCCSection,#GPSection,.driver-panel,.gp-summary-card,.gp-history-section){background:var(--fd-card)!important;border:1px solid var(--fd-line)!important;border-radius:12px!important;box-shadow:none!important}
+.fd-shell :is(#WDCSection,#WCCSection,#GPSection)::before{display:none}
+.fd-shell :is(#gridWDC,#gridWCC){display:grid!important;grid-template-columns:minmax(0,1fr)!important;max-height:none!important;overflow:visible!important;padding:0!important;gap:4px!important}
+.fd-shell :is(#gridWDC,#gridWCC)>*{width:100%!important;min-width:0!important;border-radius:7px!important;box-shadow:none!important;background:#111721!important}
+.fd-shell :is(#gridWDC,#gridWCC)>* .f1-rank-label{flex:1;min-width:0;overflow-wrap:anywhere}
+.fd-shell :is(#gridWDC,#gridWCC)>* .p-4{padding:9px!important}
+.fd-points-gap{margin-inline-start:auto;font-size:11px;font-weight:700;color:#aab7c7;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fd-shell .f1-championship-layout{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;align-items:start}
+.fd-shell .f1-championship-layout>#WDCSection{grid-column:1!important;grid-row:1!important}
+.fd-shell .f1-championship-layout>#WCCSection{grid-column:2!important;grid-row:1!important}
+.fd-shell .f1-championship-layout>#GPSection{grid-column:1/-1!important;grid-row:2!important}
+.fd-shell #GPSection #gridGPs{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))!important;max-height:none!important;overflow:visible!important;padding:0!important}
+.fd-shell :is(#gridPilotos,#gridEquipos,#gridCircuitos,#gridSeasons){max-height:none!important;overflow:visible!important;padding:12px 0!important;gap:10px!important}
+.fd-shell :is(#gridPilotos,#gridEquipos,#gridCircuitos,#gridSeasons)>*{border-radius:10px!important;box-shadow:none!important}
+.fd-shell :is(#gridPilotos,#gridEquipos,#gridCircuitos,#gridSeasons)>* p{overflow-wrap:anywhere}
+.fd-filter{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0;color:var(--fd-muted);font-size:13px}
+.fd-filter input{background:#0c1017;color:#fff;border:1px solid var(--fd-line);border-radius:8px;padding:10px 12px;min-width:0;flex:1;max-width:380px}
+.fd-filter-hidden{display:none!important}
+.fd-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:0 0 16px}
+.fd-kpi{background:var(--fd-card);border:1px solid var(--fd-line);border-top:2px solid var(--fd-accent);border-radius:9px;padding:16px;display:grid;align-content:start;gap:7px;min-width:0}
+.fd-kpi strong{font-size:clamp(17px,1.6vw,26px);font-weight:800;line-height:1.16;overflow-wrap:anywhere;letter-spacing:-.03em}
+.fd-kpi small{font-size:12px;line-height:1.35;color:var(--fd-muted);overflow-wrap:anywhere}
+.fd-shell .driver-page-grid{gap:14px!important;grid-template-areas:none!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start}
+.fd-shell .driver-page-grid>.driver-panel{grid-area:auto!important;grid-column:auto!important;grid-row:auto!important}
+.fd-shell .driver-page-grid>.driver-profile-panel,.fd-shell .driver-page-grid>.fd-gallery{grid-column:1/-1!important}
+.fd-shell #fotoPiloto img{object-fit:contain!important}
+.fd-gallery{padding:20px;min-width:0}
+.fd-gallery-title{font-size:22px;font-weight:800;margin:5px 0 12px}
+.fd-gallery-controls{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.fd-tabs{display:flex;gap:6px;margin-right:auto}
+.fd-tabs button,.fd-arrow{padding:8px 12px;border:1px solid var(--fd-line);border-radius:7px;background:#0c1017;font-size:13px;color:#dce3ec}
+.fd-tabs button[aria-pressed=true]{background:#b9212a;color:white;border-color:#f4434c}
+.fd-arrow{font-size:20px;line-height:1}.fd-arrow:disabled{opacity:.35;cursor:default}
+.fd-gallery-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 10px;min-height:130px}
+.fd-media-card{flex:0 0 clamp(156px,24vw,240px);scroll-snap-align:start;background:#101721;border:1px solid var(--fd-line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;justify-content:end}
+.fd-media-card img{width:100%;height:190px;object-fit:contain;background:radial-gradient(ellipse at bottom,#303d50,transparent 65%)}
+.fd-media-card figcaption{padding:10px;font-size:12px;font-weight:700;color:#d6dce4}
+.fd-media-empty{color:var(--fd-muted);padding:16px;line-height:1.5;font-size:13px}
+.fd-shell #monoplazaImg{object-fit:contain!important;max-height:260px!important}
+.fd-shell #gridMonoplaza{min-height:120px!important}
+.fd-shell #duplaEquipo{position:static!important;opacity:1!important;transform:none!important;display:flex!important;flex-wrap:wrap!important;gap:8px!important;height:auto!important;pointer-events:auto!important}
+.fd-shell #duplaEquipo>*{flex:1 1 120px!important;min-width:0!important}
+.fd-shell .gp-layout{gap:14px!important}
+.fd-shell .gp-podium-stage{gap:8px!important}
+.fd-shell table{font-variant-numeric:tabular-nums}
+.fd-shell :is([id^=modal],#modalForm,#modalFormGP){z-index:1000!important}
+@media(min-width:1100px){
+ body.fd-shell{padding-left:214px!important;display:block!important}
+ body.fd-shell>header{position:sticky;top:0}
+ .fd-sidebar{position:fixed;display:flex;flex-direction:column;inset:0 auto 0 0;width:214px;background:#101620;border-right:1px solid var(--fd-line);z-index:120;padding:30px 14px 16px;gap:18px}
+ .fd-sidebar .f1-links{display:grid!important;gap:5px}
+ .fd-sidebar .f1-links a{display:block;padding:12px!important;font-size:12px!important;text-transform:none!important;border-radius:7px!important}
+ .fd-sidebar .f1-links a[aria-current=page]{background:#28212a;box-shadow:inset 3px 0 0 var(--fd-accent)}
+ .fd-sidebar-footer{margin-top:auto;color:var(--fd-muted);padding:12px;font-size:12px}
+ .fd-shell .f1-desktop-nav>.f1-links{display:none!important}
+ .fd-shell .f1-mobile-dock{display:none!important}
+ .fd-shell .fd-hero{margin-inline:18px!important}
+}
+@media(max-width:1099px){.fd-shell .fd-hero{margin-inline:12px!important}}
+@media(max-width:720px){
+ .fd-shell .f1-championship-layout,.fd-shell .driver-page-grid{grid-template-columns:minmax(0,1fr)!important}
+ .fd-shell .f1-championship-layout>#WDCSection,.fd-shell .f1-championship-layout>#WCCSection,.fd-shell .f1-championship-layout>#GPSection{grid-column:1!important;grid-row:auto!important}
+ .fd-shell .fd-hero .f1-hero-content{padding:16px}
+ .fd-shell main{padding:12px 10px 100px!important}
+ .fd-shell .fd-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fd-kpi{padding:12px}
+ .fd-shell .f1-mobile-dock{overflow-x:auto}
+ .fd-shell .f1-mobile-dock a{min-width:52px}
+}
+@media(prefers-reduced-motion:reduce){.fd-shell *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

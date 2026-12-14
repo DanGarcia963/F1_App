@@ -20,7 +20,7 @@
       eyebrow: 'WELCOME TO THE PADDOCK / FORMULA 1',
       title: 'Vive cada <em>décima.</em>',
       desc: 'Resultados, pilotos, escuderías y grandes premios. Toda la historia reciente de la Fórmula 1, en una experiencia diseñada para aficionados.',
-      tags: ['PADDOCK HUB','DATOS DE COMPETICIÓN','TEMPORADA 2026']
+      tags: ['PADDOCK HUB','DATOS DE COMPETICIÓN','ARCHIVO DE TEMPORADAS']
     },
     main: {
       eyebrow: 'RACE CENTRE / LIVE DATA',
@@ -89,7 +89,8 @@
     {name:'Pilotos',icon:'01',href:'/pilotos?id='+safeCategory,active:page==='piloto'||page==='pilotos'},
     {name:'Equipos',icon:'02',href:'/teams?id='+safeCategory,active:page==='team'||page==='teams'},
     {name:'Temporadas',icon:'03',href:'/seasons?id='+safeCategory,active:page==='season'||page==='seasons'},
-    {name:'Circuitos',icon:'04',href:'/circuitos?id='+safeCategory,active:page==='circuito'||page==='circuitos'}
+    {name:'Circuitos',icon:'04',href:'/circuitos?id='+safeCategory,active:page==='circuito'||page==='circuitos'},
+    ...(safeCategory==='1'?[{name:'Repeticiones',icon:'▶',href:'/repeticiones?categoria=1',active:false}]:[])
   ];
   function el(tag, className, value) {
     const element = document.createElement(tag);
@@ -127,7 +128,7 @@
     links.setAttribute('aria-label','Navegación principal');
     navLinks.forEach(x => links.append(link(x.name,x.href,'',x.active)));
     navigation.append(links);
-    navigation.append(el('span','f1-live-chip','2026 / F1'));
+    navigation.append(el('span','f1-live-chip',safeCategory==='1'?'FORMULA 1':'CATEGORÍA '+safeCategory));
     header.prepend(navigation);
     const refresh = document.getElementById('btnRefresh');
     if (refresh) {

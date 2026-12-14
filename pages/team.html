@@ -420,28 +420,17 @@
         const mono = monoplaza[idx];
         if (!mono) return;
         console.log(mono.anio, mono.F1_Car)
-        if(verifiedIndy == 1)
-      {    
-        document.getElementById('nombreMonoplaza').textContent = `${mono.register_name} ${mono.anio} ${mono.F1_Car}`
-         imgMUrl = await obtenerImagenWikipedia(`${monoplaza[idx].nombre} ${monoplaza[idx].F1_Car}`);
-        if(!imgMUrl){
-          imgMUrl = await obtenerImagenWikipedia(`${monoplaza[idx].register_name} ${monoplaza[idx].F1_Car}`);
-        }
-      }
-      else{
-        imgMUrl = await obtenerFotoMonoplaza(infoEquipo.nombre, mono.F1_Car)
-      }
-        const imgElement =document.getElementById("monoplazaImg");
-        
-        if(imgMUrl){
-
-          imgElement.src = imgMUrl;
-        imgElement.alt = mono.F1_Car;
-        }
-        else{
-          const div = document.getElementById('gridMonoplaza')
-          div.className=`invisible`
-        }
+        document.getElementById('nombreMonoplaza').textContent = `${mono.register_name} ${mono.anio} ${mono.F1_Car}`;
+        imgMUrl=window.F1Media?.car(infoEquipo.nombre,mono.F1_Car,mono.anio)||await obtenerFotoMonoplaza(infoEquipo.nombre,mono.F1_Car);
+        const imgElement=document.getElementById("monoplazaImg");
+        let notice=document.getElementById('localCarNotice');
+        if(!notice){notice=document.createElement('p');notice.id='localCarNotice';notice.className='fd-media-empty';imgElement.after(notice);}
+        document.getElementById('gridMonoplaza').classList.remove('invisible');
+        imgElement.hidden=!imgMUrl;
+        notice.hidden=!!imgMUrl;
+        notice.textContent='Fotografía local aún no disponible para este monoplaza.';
+        imgElement.onerror=()=>{imgElement.hidden=true;notice.hidden=false;};
+        if(imgMUrl){imgElement.src=imgMUrl;imgElement.alt=mono.F1_Car;}else imgElement.removeAttribute('src');
         const statsEquipo = await obtenerStatsDuplaEquipo(mono.anio);
         console.log(statsEquipo.length)
         const contDupla = document.getElementById('duplaEquipo');

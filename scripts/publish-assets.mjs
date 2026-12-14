@@ -1,0 +1,43 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const ext=/\.(png|jpe?g|webp|avif|svg)$/i;
+export function publishAssets(root,output){
+  const dest=path.join(output,'assets');
+  fs.mkdirSync(dest,{recursive:true});
+  const entries=[];
+  function walk(dir,fn){
+    if(!fs.existsSync(dir))return;
+    for(const item of fs.readdirSync(dir,{withFileTypes:true})){
+      const full=path.join(dir,item.name);
+      if(item.isDirectory())walk(full,fn);
+      else if(item.isFile()&&ext.test(item.name))fn(full);
+    }
+  }
+  function copy(dir,kind,filter=()=>true){
+    walk(dir,full=>{
+      const rel=path.relative(dir,full).split(path.sep);
+      if(!filter(rel))return;
+      const target=[kind,...rel];
+      const out=path.join(dest,...target);
+      fs.mkdirSync(path.dirname(out),{recursive:true});
+      fs.copyFileSync(full,out);
+      const file=rel.at(-1).replace(ext,'');
+      const name=rel.length>1?rel[0]:file;
+      const item={kind,name,file,url:'/assets/'+target.map(encodeURIComponent).join('/')};
+      if(/^\d{4}$/.test(file))item.year=Number(file);
+      const existing=entries.findIndex(x=>x.url===item.url);
+      if(existing>=0)entries[existing]=item;else entries.push(item);
+    });
+  }
+  copy(path.join(root,'Driver_photos'),'drivers');
+  copy(path.join(root,'Team_photos'),'teams',rel=>rel.length===1);
+  copy(path.join(root,'Team_photos','Monoplazas'),'cars');
+  copy(path.join(root,'Logos'),'logos');
+  for(const kind of ['drivers','teams','cars','helmets','logos'])
+    copy(path.join(root,'public','assets',kind),kind);
+  entries.sort((a,b)=>a.url.localeCompare(b.url));
+  fs.writeFileSync(path.join(dest,'manifest.json'),JSON.stringify(entries,null,2));
+  fs.writeFileSync(path.join(dest,'manifest.js'),'window.F1_ASSETS='+JSON.stringify(entries).replace(/</g,'\\u003c')+';\n');
+  console.log('Local media: '+entries.length+' assets');
+  return entries;
+}

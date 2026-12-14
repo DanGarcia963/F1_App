@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {publishAssets} from './publish-assets.mjs';
 
 const root = process.cwd();
 const output = path.join(root, 'dist');
@@ -32,6 +33,9 @@ fs.cpSync(path.join(root, 'public', 'styles'), path.join(output, 'styles'), { re
 fs.copyFileSync(path.join(root, 'scripts', 'admin-fetch.js'), path.join(output, 'admin-fetch.js'));
 fs.copyFileSync(path.join(root, 'scripts', 'f1-ui.js'), path.join(output, 'f1-ui.js'));
 
+publishAssets(root,output);
+for (const name of ['f1-media.js','f1-dashboard.js']) fs.copyFileSync(path.join(root,'scripts',name),path.join(output,name));
+
 const redirects = ['/api/* ' + backendUrl.origin + '/api/:splat 200'];
 const pagesDir = path.join(root, 'pages');
 const pages = fs.readdirSync(pagesDir).filter(name => name.endsWith('.html')).sort();
@@ -39,11 +43,12 @@ const pages = fs.readdirSync(pagesDir).filter(name => name.endsWith('.html')).so
 for (const name of pages) {
   let html = fs.readFileSync(path.join(pagesDir, name), 'utf8');
   html = html.replace(/href=(["'])styles\/style\.css\1/g, 'href="/styles/style.css"');
+  html = html.replace(/<\/head>/i, '<script src="/assets/manifest.js"></script><script src="/f1-media.js"></script><link rel="stylesheet" href="/styles/f1-dashboard.css"></head>');
   if (name !== 'repeticiones.html') {
     // Keep existing script bindings, but add the global responsive Paddock skin.
     html = html.replaceAll('/Logos/LogoF1.png', '/Logos/F1.png');
     html = html.replace(/<\/head>/i,
-      '<link rel="stylesheet" href="/styles/f1-premium.css"><script src="/f1-ui.js" defer></script></head>');
+      '<link rel="stylesheet" href="/styles/f1-premium.css"><script src="/f1-ui.js" defer></script><script src="/f1-dashboard.js" defer></script></head>');
     html = html.replace(/<head\b[^>]*>/i, match => match + '\n  <script src="/admin-fetch.js"></script>');
   }
   // Only the diagnostic page receives the public backend origin (no secrets).
