@@ -3,15 +3,16 @@
 'use strict';
 const entries=Array.isArray(window.F1_ASSETS)?window.F1_ASSETS:[];
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-const alias={alexalbon:'alexanderalbon',andreakimiantonelli:'kimiantonelli',carlossainz:'carlossainzjr',checoperez:'sergioperez',redbullracing:'redbull'};
+const alias={alexalbon:'alexanderalbon',andreakimiantonelli:'kimiantonelli',carlossainz:'carlossainzjr',checoperez:'sergioperez',redbullracing:'redbull',haasf1team:'haas',audirevolutf1team:'audi',cadillacf1team:'cadillac',visacashappracingbulls:'racingbulls',racingbullsf1team:'racingbulls',mercedesamgpetronasf1team:'mercedes',scuderiaferrari:'ferrari'};
 const key=s=>alias[norm(s)]||norm(s);
 const list=(kind,name)=>entries.filter(e=>e.kind===kind&&key(e.name)===key(name));
-const pick=(items,predicate)=>items.find(predicate)?.url||null;
+const pick=(items,predicate)=>{const matches=items.filter(predicate);return (matches.find(e=>e.url.endsWith('.png'))||matches[0])?.url||null;};
 function driver(name,year){
   const items=list('drivers',name);
   const exact=year!=null?pick(items,e=>e.year===Number(year)):null;
   // A generic portrait is not labelled as a dated image.
-  return exact||pick(items,e=>norm(e.file)==='driver')||(!year?items.filter(e=>e.year).sort((a,b)=>b.year-a.year)[0]?.url:null)||null;
+  const latest=!year?Math.max(0,...items.map(e=>e.year||0)):0;
+  return exact||(latest?pick(items,e=>e.year===latest):null)||pick(items,e=>norm(e.file)==='driver')||null;
 }
 function team(name){return pick(list('teams',name),()=>true);}
 function car(name,model,year){
@@ -33,7 +34,7 @@ function renderGallery(root,name){
  function draw(){
   stage.replaceChildren();
   const items=list(current,name).filter(e=>e.year||current==='drivers'&&norm(e.file)==='driver').sort((a,b)=>(b.year||0)-(a.year||0));
-  const unique=[...new Map(items.map(e=>[e.year||'portrait',e])).values()];
+  const unique=[...new Set(items.map(e=>e.year||'portrait'))].map(k=>items.find(e=>(e.year||'portrait')===k&&e.url.endsWith('.png'))||items.find(e=>(e.year||'portrait')===k));
   if(!unique.length)stage.append(el('p','fd-media-empty',current==='helmets'?'Aún no hay cascos con temporada verificada.':'No hay retratos locales disponibles.'));
   for(const e of unique){
     const card=el('figure','fd-media-card');const img=el('img');img.src=e.url;img.alt=name+(e.year?' · '+e.year:' · retrato sin año');img.loading='lazy';img.decoding='async';

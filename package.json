@@ -6,9 +6,14 @@
   "scripts": {
     "build": "node scripts/build-frontend.mjs",
     "test:flow": "node --test tests/flow.test.mjs",
-    "test:ui": "node --test tests/presentation.test.mjs"
+    "test:ui": "node --test tests/presentation.test.mjs",
+    "assets:png": "node scripts/convert-assets.mjs --in-place",
+    "test:media": "node --test tests/local-media.test.mjs"
   },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
   }
 }

@@ -143,7 +143,9 @@ function addPortrait(avatar, driver, year) {
   const folder = year === '2026' && portraitFolders2026[driver.name_acronym];
   const fallback = portraits[driver.headshot_url] || driver.headshot_url;
   const sources = [];
-  if (folder) sources.push('/Driver_photos/' + encodeURIComponent(folder) + '/2026.png');
+  const local=window.F1Media?.driver(folder||driver.full_name||driver.name||'',year);
+  if(local)sources.push(local);
+  if (folder && Number(year)===2026) sources.push('/Driver_photos/' + encodeURIComponent(folder) + '/2026.png');
   if (fallback) sources.push(fallback);
   if (!sources.length) return;
 

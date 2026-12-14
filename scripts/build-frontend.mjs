@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {publishAssets} from './publish-assets.mjs';
+import {convertSeasonAssets} from './convert-assets.mjs';
 
 const root = process.cwd();
 const output = path.join(root, 'dist');
@@ -33,6 +34,7 @@ fs.cpSync(path.join(root, 'public', 'styles'), path.join(output, 'styles'), { re
 fs.copyFileSync(path.join(root, 'scripts', 'admin-fetch.js'), path.join(output, 'admin-fetch.js'));
 fs.copyFileSync(path.join(root, 'scripts', 'f1-ui.js'), path.join(output, 'f1-ui.js'));
 
+await convertSeasonAssets(path.join(root,'public','assets'),path.join(output,'assets'));
 publishAssets(root,output);
 for (const name of ['f1-media.js','f1-dashboard.js']) fs.copyFileSync(path.join(root,'scripts',name),path.join(output,name));
 

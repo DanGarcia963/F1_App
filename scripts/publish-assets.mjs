@@ -20,7 +20,7 @@ export function publishAssets(root,output){
       const target=[kind,...rel];
       const out=path.join(dest,...target);
       fs.mkdirSync(path.dirname(out),{recursive:true});
-      fs.copyFileSync(full,out);
+      if(path.resolve(full)!==path.resolve(out))fs.copyFileSync(full,out);
       const file=rel.at(-1).replace(ext,'');
       const name=rel.length>1?rel[0]:file;
       const item={kind,name,file,url:'/assets/'+target.map(encodeURIComponent).join('/')};
@@ -35,6 +35,8 @@ export function publishAssets(root,output){
   copy(path.join(root,'Logos'),'logos');
   for(const kind of ['drivers','teams','cars','helmets','logos'])
     copy(path.join(root,'public','assets',kind),kind);
+  // Index PNGs generated in dist alongside archived originals, without copying them again.
+  for(const kind of ['drivers','teams','cars','helmets','logos'])copy(path.join(dest,kind),kind);
   entries.sort((a,b)=>a.url.localeCompare(b.url));
   fs.writeFileSync(path.join(dest,'manifest.json'),JSON.stringify(entries,null,2));
   fs.writeFileSync(path.join(dest,'manifest.js'),'window.F1_ASSETS='+JSON.stringify(entries).replace(/</g,'\\u003c')+';\n');

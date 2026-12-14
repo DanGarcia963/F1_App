@@ -1,0 +1,163 @@
+[
+  {
+    "path": "drivers/Lewis Hamilton/2026.webp",
+    "gitBlob": "bce44f4d8c5bc9b476b25c3778d355de15dfd95e",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Ferrari/HAM.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/George Russell/2026.webp",
+    "gitBlob": "606592eeb0ff761573c2f5fe8a71938c91acea7a",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Mercedes/RUS.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Charles Leclerc/2026.webp",
+    "gitBlob": "f24d6c0230ab9c8f0c9d5911bd7f547a9d5aa39a",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Ferrari/LEC.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Esteban Ocon/2026.webp",
+    "gitBlob": "ef57ab994b6376fc90409ec471a63afe9c09d9e3",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Haas%20F1%20Team/OCO.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Oliver Bearman/2026.webp",
+    "gitBlob": "bbb6f680cb1c7e31a4f81a8820dd4c54004d90cd",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Haas%20F1%20Team/BEA.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Gabriel Bortoleto/2026.webp",
+    "gitBlob": "30cf3d7642d26c17e94537c91786a66e9431d382",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Audi/BOR.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Nico Hülkenberg/2026.webp",
+    "gitBlob": "b64abdb11029868cceb12b418912630d793b5339",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Audi/HUL.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Pierre Gasly/2026.webp",
+    "gitBlob": "6cdab6e0ede1a01b3c5e45353a591e36c8e81876",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Alpine/GAS.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Franco Colapinto/2026.webp",
+    "gitBlob": "637209b6cd962d153c8b30e8df3eb07209c2362c",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Alpine/COL.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Sergio Pérez/2026.webp",
+    "gitBlob": "e1161ceabcf4af5dace415e7fa6421c75ba6efe3",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Cadillac/PER.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "drivers/Rafael Câmara/2026.webp",
+    "gitBlob": "acc5f080a0ca1c46f7dcde5642cd7c6c74528511",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/drivers/Haas%20F1%20Team/CAM.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Audi/2026.webp",
+    "gitBlob": "5608fb29a264c9bd8891c81cbe44ee8a2ec28ed6",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Audi.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Alpine/2026.webp",
+    "gitBlob": "634b0a2f6c0a68b1a9cdab85ba14dfc1556177a7",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Alpine.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Aston Martin/2026.webp",
+    "gitBlob": "90b41c49fd727fd7c0c8f93b113bd1c395659856",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Aston%20Martin.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Cadillac/2026.webp",
+    "gitBlob": "4f43d0fe15d2d709e359de62147adec5caaa3b82",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Cadillac.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Ferrari/2026.webp",
+    "gitBlob": "b58d767b211a906bd263b62d2ec77cd09cd309cc",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Ferrari.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Haas/2026.webp",
+    "gitBlob": "ebb4b25f404e75ec52ec6977b0c542d019bcb13c",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Haas%20F1%20Team.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/McLaren/2026.webp",
+    "gitBlob": "31584710e67c11363f1b5ff23e36646d8b9db82b",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/McLaren.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Mercedes/2026.webp",
+    "gitBlob": "01eb348169af8140e60bdb5be3863dae7aa7268d",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Mercedes.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Racing Bulls/2026.webp",
+    "gitBlob": "a60f09d475e140e8849a4263aae7c159d431c6d0",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Racing%20Bulls.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Red Bull Racing/2026.webp",
+    "gitBlob": "8db36599cc181fcc6b475a2c5431399d49c642cd",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Red%20Bull%20Racing.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "cars/Williams/2026.webp",
+    "gitBlob": "75342778e3c5a11927b2752d714491370f4d59f0",
+    "source": "https://github.com/TracingInsights/2026/blob/main/images/cars/Williams.webp",
+    "origin": "Formula1.com media via TracingInsights",
+    "rights": "Third-party media; no independent redistribution license verified"
+  },
+  {
+    "path": "teams/Audi.avif",
+    "gitBlob": "1648084f5a3e2e642be04defe240e6126028ae97",
+    "source": "https://github.com/teresakrchen/f1-team-logo-2026/blob/main/Audi.avif",
+    "origin": "Audi logo via teresakrchen/f1-team-logo-2026",
+    "rights": "Third-party media; no independent redistribution license verified"
+  }
+]
