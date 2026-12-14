@@ -8,7 +8,8 @@
     "test:flow": "node --test tests/flow.test.mjs",
     "test:ui": "node --test tests/presentation.test.mjs",
     "assets:png": "node scripts/convert-assets.mjs --in-place",
-    "test:media": "node --test tests/local-media.test.mjs"
+    "test:media": "node --test tests/local-media.test.mjs",
+    "assets:history": "node scripts/import-historical-cars.mjs"
   },
   "engines": {
     "node": ">=20"

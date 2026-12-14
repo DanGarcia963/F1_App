@@ -251,6 +251,7 @@
       </section>
 
     </div>
+    <section id="historicalCarArchive" class="fd-gallery fd-car-archive" hidden aria-label="Archivo histórico de monoplazas"></section>
     <!-- Script para cargar datos -->
     <script>
 
@@ -503,6 +504,7 @@
           document.getElementById("nombrePiloto").textContent = infoEquipo.nombre;
           document.getElementById("equipoPiloto").textContent = infoEquipo.Motor;
           document.getElementById("NameTeam").textContent = infoEquipo.nombre;
+          window.F1Media?.renderCarArchive(document.getElementById("historicalCarArchive"),infoEquipo.nombre);
           document.getElementById("Motor").textContent = infoEquipo.Motor;
           document.getElementById("nacionalidadPiloto").textContent = infoEquipo.pais;
           document.getElementById("puntosTotales").textContent = acumPuntos;

@@ -92,3 +92,12 @@ body:has(#race):has(#track):has(#tower) .panel{background:#151c27!important;bord
 body:has(#race):has(#track):has(#tower) :is(button,select){border-radius:8px}
 .fd-shell #driverMediaGallery{min-height:190px}
 .fd-shell .fd-gallery-track:focus-visible{outline:2px solid #f4434c;outline-offset:2px}
+
+.fd-car-archive{width:calc(100% - 36px);max-width:1540px;margin:18px auto;background:var(--fd-card);border:1px solid var(--fd-line);border-radius:12px}
+.fd-car-track .fd-car-card{flex:0 0 clamp(245px,34vw,360px)}
+.fd-car-card img,.fd-car-missing{height:170px;object-fit:contain;background:#101721}
+.fd-car-missing{display:grid;place-items:center;color:var(--fd-muted);font-size:13px}
+.fd-car-card figcaption{display:flex;flex-direction:column;gap:5px;min-height:110px}
+.fd-car-credit{font-size:10px;color:var(--fd-muted);font-weight:400;overflow-wrap:anywhere}
+.fd-car-card a{font-size:11px;text-decoration:underline}
+.fd-car-year{padding:8px 12px;background:#101721;border:1px solid var(--fd-line);border-radius:7px;flex:1;max-width:230px}

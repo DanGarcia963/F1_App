@@ -45,7 +45,7 @@ const pages = fs.readdirSync(pagesDir).filter(name => name.endsWith('.html')).so
 for (const name of pages) {
   let html = fs.readFileSync(path.join(pagesDir, name), 'utf8');
   html = html.replace(/href=(["'])styles\/style\.css\1/g, 'href="/styles/style.css"');
-  html = html.replace(/<\/head>/i, '<script src="/assets/manifest.js"></script><script src="/f1-media.js"></script></head>');
+  html = html.replace(/<\/head>/i, '<script src="/assets/manifest.js"></script><script src="/assets/cars-catalog.js"></script><script src="/f1-media.js"></script></head>');
   if (name !== 'repeticiones.html') {
     // Keep existing script bindings, but add the global responsive Paddock skin.
     html = html.replaceAll('/Logos/LogoF1.png', '/Logos/F1.png');

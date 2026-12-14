@@ -15,7 +15,8 @@ export async function convertSeasonAssets(source,target){
         if(ent.isDirectory()){await walk(full);continue;}
         if(!ent.isFile()||!(/\.(webp|avif)$/i.test(ent.name)))continue;
         if(kind==='teams'&&ent.name!=='Audi.avif')continue;
-        if(kind!=='teams'&&ent.name!=='2026.webp')continue;
+        if(kind==='drivers'&&ent.name!=='2026.webp')continue;
+        if(kind==='cars'&&ent.name!=='2026.webp'&&!/^\d{4}$/.test(path.basename(dir)))continue;
         const out=path.join(target,kind,path.relative(folder,full).replace(/\.(webp|avif)$/i,'.png'));
         if(fs.existsSync(out))continue;
         fs.mkdirSync(path.dirname(out),{recursive:true});
