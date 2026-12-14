@@ -497,8 +497,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Renault.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "1ce7ec675585b44d90aab9d49234ce6e9f38d6f2"
+      },
+      "existingPath": "cars/Renault/2018/renault-rs18.png"
     },
     {
       "year": 2019,
@@ -518,8 +520,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Renault.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "cf86406c35183b82398e9d6e879fd6a31eec1b23"
+      },
+      "existingPath": "cars/Renault/2019/renault-rs19.png"
     },
     {
       "year": 2020,
@@ -539,8 +543,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Renault.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "5ecb8dfe5be325b94bf391ec1055b8bc25192d64"
+      },
+      "existingPath": "cars/Renault/2020/renault-rs20.png"
     },
     {
       "year": 2021,
@@ -560,8 +566,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Alpine.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "83c932a96fdf58f1d5f67e3d19889a5fd5fbfe93"
+      },
+      "existingPath": "cars/Alpine/2021/alpine-a521.png"
     },
     {
       "year": 2022,
@@ -581,8 +589,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Alpine.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "c35e30d5ca08efcbf82280e80b82bb20bae14ebe"
+      },
+      "existingPath": "cars/Alpine/2022/alpine-a522.png"
     },
     {
       "year": 2023,
@@ -602,8 +612,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Alpine.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "f24ed9f7b782b4bc62a78074ea8fcdc96aaabd35"
+      },
+      "existingPath": "cars/Alpine/2023/alpine-a523.png"
     },
     {
       "year": 2024,
@@ -1107,8 +1119,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Force%20India.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "ce162139d5fe62726a7ee3db61c872a8655238c1"
+      },
+      "existingPath": "cars/Force India/2018/force-india-vjm11.png"
     },
     {
       "year": 2019,
@@ -1128,8 +1142,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Racing%20Point.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "ffabaf86306a366f941ad6748124e5bd107c34d0"
+      },
+      "existingPath": "cars/Racing Point/2019/racing-point-rp19.png"
     },
     {
       "year": 2020,
@@ -1149,8 +1165,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Racing%20Point.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "2221b4942dcab747145d9e09f8ae422ec18a2773"
+      },
+      "existingPath": "cars/Racing Point/2020/racing-point-rp20.png"
     },
     {
       "year": 2021,
@@ -1170,8 +1188,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Aston%20Martin.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "a4d2542264bf4b52b81b10e57f148a8c22391b2b"
+      },
+      "existingPath": "cars/Aston Martin/2021/aston-martin-amr21.png"
     },
     {
       "year": 2022,
@@ -1191,8 +1211,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Aston%20Martin.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "2b0b3b2fb7d4ec61da0ad64fa831131fc96e5615"
+      },
+      "existingPath": "cars/Aston Martin/2022/aston-martin-amr22.png"
     },
     {
       "year": 2023,
@@ -1212,8 +1234,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Aston%20Martin.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "cca07a1097af27616f822c0ba2e156341a1af955"
+      },
+      "existingPath": "cars/Aston Martin/2023/aston-martin-amr23.png"
     },
     {
       "year": 2024,
@@ -1692,8 +1716,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Sauber.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "b23d71155401099e193a1eae9eb77fef2c002374"
+      },
+      "existingPath": "cars/Sauber/2018/sauber-c37.png"
     },
     {
       "year": 2019,
@@ -1713,8 +1739,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Alfa%20Romeo%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "b01f4a9b6a1f2c4dc8d8456fbf9d1598c9c83273"
+      },
+      "existingPath": "cars/Alfa Romeo/2019/alfa-romeo-c38.png"
     },
     {
       "year": 2020,
@@ -1734,8 +1762,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Alfa%20Romeo%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "06a20a10a6971af62da742844dbb44fa93c18d5a"
+      },
+      "existingPath": "cars/Alfa Romeo/2020/alfa-romeo-c39.png"
     },
     {
       "year": 2021,
@@ -1755,8 +1785,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Alfa%20Romeo%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "024784ef7445eb5832253380a2f96fa27cf856a1"
+      },
+      "existingPath": "cars/Alfa Romeo/2021/alfa-romeo-c41.png"
     },
     {
       "year": 2022,
@@ -1776,8 +1808,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Alfa%20Romeo.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "5de65da0d67eba1490672f9f2997b7684c8abecc"
+      },
+      "existingPath": "cars/Alfa Romeo/2022/alfa-romeo-c42.png"
     },
     {
       "year": 2023,
@@ -1797,8 +1831,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Alfa%20Romeo.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "9fb2be17a12f678adf56e16c0c26d40377d49c92"
+      },
+      "existingPath": "cars/Alfa Romeo/2023/alfa-romeo-c43.png"
     },
     {
       "year": 2024,
@@ -2314,8 +2350,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Ferrari.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "e3c8216945afccb972b6ec5d52a3d42bda28a2dd"
+      },
+      "existingPath": "cars/Ferrari/2018/ferrari-sf71h.png"
     },
     {
       "year": 2019,
@@ -2335,8 +2373,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Ferrari.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "724c52f08b70311aa4439a68154d81acf2684e11"
+      },
+      "existingPath": "cars/Ferrari/2019/ferrari-sf90.png"
     },
     {
       "year": 2020,
@@ -2356,8 +2396,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Ferrari.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "4e137a06a492da053e0b9d34ae5e816fdd70b7bf"
+      },
+      "existingPath": "cars/Ferrari/2020/ferrari-sf1000.png"
     },
     {
       "year": 2021,
@@ -2377,8 +2419,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Ferrari.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "1626c50f51a3c57d6328aa635af07cef4d62e010"
+      },
+      "existingPath": "cars/Ferrari/2021/ferrari-sf21.png"
     },
     {
       "year": 2022,
@@ -2398,8 +2442,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Ferrari.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "d3343ef237daab254ba26e87f1e2282716f2014f"
+      },
+      "existingPath": "cars/Ferrari/2022/ferrari-f1-75.png"
     },
     {
       "year": 2023,
@@ -2419,8 +2465,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Ferrari.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "5a437a634a1eaf14c6ef724ba710b7235ca03784"
+      },
+      "existingPath": "cars/Ferrari/2023/ferrari-sf-23.png"
     },
     {
       "year": 2024,
@@ -2547,8 +2595,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Haas%20F1%20Team.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "6afeb154e97d3f7119d0dd2599803006bf867cb3"
+      },
+      "existingPath": "cars/Haas/2018/haas-vf-18.png"
     },
     {
       "year": 2019,
@@ -2568,8 +2618,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Haas%20F1%20Team.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "0e73d83040bcf6449ceaeae67bbcce6405fee6bf"
+      },
+      "existingPath": "cars/Haas/2019/haas-vf-19.png"
     },
     {
       "year": 2020,
@@ -2589,8 +2641,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Haas%20F1%20Team.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "7761d841424ceb179251cbce76707f6e2737ce6e"
+      },
+      "existingPath": "cars/Haas/2020/haas-vf-20.png"
     },
     {
       "year": 2021,
@@ -2610,8 +2664,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Haas%20F1%20Team.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "3d0c171e69799567f658e80a33de8f375954725c"
+      },
+      "existingPath": "cars/Haas/2021/haas-vf-21.png"
     },
     {
       "year": 2022,
@@ -2631,8 +2687,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Haas%20F1%20Team.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "cce08d780c489e589ae489fdb7a429a38ed2a59a"
+      },
+      "existingPath": "cars/Haas/2022/haas-vf-22.png"
     },
     {
       "year": 2023,
@@ -2652,8 +2710,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Haas%20F1%20Team.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "a4069de4d3c27783a271550296f33c3785236766"
+      },
+      "existingPath": "cars/Haas/2023/haas-vf-23.png"
     },
     {
       "year": 2024,
@@ -3122,8 +3182,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/McLaren.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "e9a06ca70c5df00ed520cd9df4e29648b9214199"
+      },
+      "existingPath": "cars/McLaren/2018/mclaren-mcl33.png"
     },
     {
       "year": 2019,
@@ -3143,8 +3205,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/McLaren.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "ae86cf0861348805133089316bec3c107e0d6b79"
+      },
+      "existingPath": "cars/McLaren/2019/mclaren-mcl34.png"
     },
     {
       "year": 2020,
@@ -3164,8 +3228,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/McLaren.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "40730f845f06d14fa1fe52e0c5d5836d1a2f6028"
+      },
+      "existingPath": "cars/McLaren/2020/mclaren-mcl35.png"
     },
     {
       "year": 2021,
@@ -3179,14 +3245,8 @@
         "mclaren-f1-team"
       ],
       "path": "cars/McLaren/2021/mclaren-mcl35m.png",
-      "source": {
-        "type": "season-archive",
-        "url": "https://raw.githubusercontent.com/TracingInsights/2021/main/images/cars/McLaren.png",
-        "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/McLaren.png",
-        "credit": "Formula1.com / TracingInsights",
-        "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+      "source": null,
+      "note": "El archivo del proveedor de 2021 era idéntico al MCL35 de 2020 (motor Renault visible). Se excluyó hasta conseguir una fotografía del MCL35M."
     },
     {
       "year": 2022,
@@ -3206,8 +3266,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/McLaren.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "2b2447569ee781363f8e6a9517087c2c49f3f775"
+      },
+      "existingPath": "cars/McLaren/2022/mclaren-mcl36.png"
     },
     {
       "year": 2023,
@@ -3227,8 +3289,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/McLaren.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "b63f3788f7e61cab48b72a23d8f24801f7d94ebc"
+      },
+      "existingPath": "cars/McLaren/2023/mclaren-mcl60.png"
     },
     {
       "year": 2024,
@@ -3691,8 +3755,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Mercedes.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "f6cfe8e5b9864a502f88396e4f50ffaf7f4b7841"
+      },
+      "existingPath": "cars/Mercedes/2018/mercedes-f1-w09.png"
     },
     {
       "year": 2019,
@@ -3712,8 +3778,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Mercedes.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "e319ec6137005030bbed354ca36e57f5f242b11a"
+      },
+      "existingPath": "cars/Mercedes/2019/mercedes-f1-w10.png"
     },
     {
       "year": 2020,
@@ -3733,8 +3801,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Mercedes.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "25ca2af18550e7f9d9c040d7ea1283eab22b80d8"
+      },
+      "existingPath": "cars/Mercedes/2020/mercedes-f1-w11.png"
     },
     {
       "year": 2021,
@@ -3754,8 +3824,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Mercedes.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "a3ed5b39e51e6284c3ddbb92e4e2e89b9ca317db"
+      },
+      "existingPath": "cars/Mercedes/2021/mercedes-f1-w12.png"
     },
     {
       "year": 2022,
@@ -3775,8 +3847,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Mercedes.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "ab6bcfa6a8f1ebef61ea73da902c681b38add3c3"
+      },
+      "existingPath": "cars/Mercedes/2022/mercedes-f1-w13.png"
     },
     {
       "year": 2023,
@@ -3796,8 +3870,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Mercedes.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "8377bf9891095a9badf3b943224454ba964b7f7b"
+      },
+      "existingPath": "cars/Mercedes/2023/mercedes-f1-w14.png"
     },
     {
       "year": 2024,
@@ -4302,8 +4378,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Toro%20Rosso.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "ab7727e6fafeb439a33c8611287e4e41114ac516"
+      },
+      "existingPath": "cars/Toro Rosso/2018/toro-rosso-str13.png"
     },
     {
       "year": 2019,
@@ -4323,8 +4401,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Toro%20Rosso.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "76bb2c18c04378efa0bcf14658b7e99e33935977"
+      },
+      "existingPath": "cars/Toro Rosso/2019/toro-rosso-str14.png"
     },
     {
       "year": 2020,
@@ -4344,8 +4424,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/AlphaTauri.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "885ada749814229d03d22a6e4c5baae412698e09"
+      },
+      "existingPath": "cars/AlphaTauri/2020/alphatauri-at01.png"
     },
     {
       "year": 2021,
@@ -4365,8 +4447,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/AlphaTauri.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "6e25d5395b75b8a35f144d5f1081e54f9c1b9bfa"
+      },
+      "existingPath": "cars/AlphaTauri/2021/alphatauri-at02.png"
     },
     {
       "year": 2022,
@@ -4386,8 +4470,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/AlphaTauri.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "5cb621dc142b04a0bb94eea4d213c1130f558246"
+      },
+      "existingPath": "cars/AlphaTauri/2022/alphatauri-at03.png"
     },
     {
       "year": 2023,
@@ -4407,8 +4493,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/AlphaTauri.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "6f3d0aa428f2e83e02e8439e5b2113a10480f358"
+      },
+      "existingPath": "cars/AlphaTauri/2023/alphatauri-at04.png"
     },
     {
       "year": 2024,
@@ -4891,8 +4979,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Red%20Bull%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "6797acf1c908bd59450a3e1f2e94d3be521c59a9"
+      },
+      "existingPath": "cars/Red Bull Racing/2018/red-bull-rb14.png"
     },
     {
       "year": 2019,
@@ -4912,8 +5002,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Red%20Bull%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "f067d8cf341babbf6a8cf12b39e9897eb761cd45"
+      },
+      "existingPath": "cars/Red Bull Racing/2019/red-bull-rb15.png"
     },
     {
       "year": 2020,
@@ -4933,8 +5025,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Red%20Bull%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "691104839833f913c7b8b0ea3c3fdd5fd147f88a"
+      },
+      "existingPath": "cars/Red Bull Racing/2020/red-bull-rb16.png"
     },
     {
       "year": 2021,
@@ -4954,8 +5048,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Red%20Bull%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "57d9b6177fce1eeaae195a2eb5b39c56b41bb0be"
+      },
+      "existingPath": "cars/Red Bull Racing/2021/red-bull-rb16b.png"
     },
     {
       "year": 2022,
@@ -4975,8 +5071,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Red%20Bull%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "6d2b8db17e617eeaa8ed4bf2cb391dd890ea134f"
+      },
+      "existingPath": "cars/Red Bull Racing/2022/red-bull-rb18.png"
     },
     {
       "year": 2023,
@@ -4996,8 +5094,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Red%20Bull%20Racing.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "eb4d2955ceb6f6fa50f89e5d0d24ecc11b5c7cc0"
+      },
+      "existingPath": "cars/Red Bull Racing/2023/red-bull-rb19.png"
     },
     {
       "year": 2024,
@@ -5476,8 +5576,10 @@
         "page": "https://github.com/TracingInsights/2018/blob/main/images/cars/Williams.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "957515d3ecd122ceda69f2f32ee2c5375425ca69"
+      },
+      "existingPath": "cars/Williams/2018/williams-fw41.png"
     },
     {
       "year": 2019,
@@ -5497,8 +5599,10 @@
         "page": "https://github.com/TracingInsights/2019/blob/main/images/cars/Williams.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "006f078b0904fa3b0dc99f3b07d3c46d4a689193"
+      },
+      "existingPath": "cars/Williams/2019/williams-fw42.png"
     },
     {
       "year": 2020,
@@ -5518,8 +5622,10 @@
         "page": "https://github.com/TracingInsights/2020/blob/main/images/cars/Williams.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "451aba4eec8569b117e57f1c72600d05342dbf13"
+      },
+      "existingPath": "cars/Williams/2020/williams-fw43.png"
     },
     {
       "year": 2021,
@@ -5539,8 +5645,10 @@
         "page": "https://github.com/TracingInsights/2021/blob/main/images/cars/Williams.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "5075efb8874cdbaf4b7f8db8b4352c7b4a7b5d34"
+      },
+      "existingPath": "cars/Williams/2021/williams-fw43b.png"
     },
     {
       "year": 2022,
@@ -5560,8 +5668,10 @@
         "page": "https://github.com/TracingInsights/2022/blob/main/images/cars/Williams.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "245591d09335b96e9da5010469143042e1a593ec"
+      },
+      "existingPath": "cars/Williams/2022/williams-fw44.png"
     },
     {
       "year": 2023,
@@ -5581,8 +5691,10 @@
         "page": "https://github.com/TracingInsights/2023/blob/main/images/cars/Williams.png",
         "credit": "Formula1.com / TracingInsights",
         "license": "Third-party media; independent redistribution license not verified",
-        "confidence": "season archive; one chassis in F1DB"
-      }
+        "confidence": "season archive; one chassis in F1DB",
+        "blobSha": "56930035137bc4abde6417bf9f408cec97e6bafc"
+      },
+      "existingPath": "cars/Williams/2023/williams-fw45.png"
     },
     {
       "year": 2024,
